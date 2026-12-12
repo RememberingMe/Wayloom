@@ -14,7 +14,15 @@ Setup enables Windows startup on first install. Change it in Studio settings. Up
 
 ## Interface language
 
-Studio uses the Windows display language. Companion uses the game language. Both fall back to English. Choose English, German, Spanish, French or Russian independently in Studio settings and in the add-on’s **Settings** below the module list. This does not change the translation target.
+Studio uses the Windows display language. Companion uses the game language. Both fall back to English. Choose English, German, Spanish, French, Russian, Brazilian Portuguese or Simplified Chinese independently in Studio settings and in the add-on’s **Settings** below the module list. This does not change the translation target.
+
+On first setup, incoming translation uses the game language when supported, otherwise English. Existing choices are kept. Open `/wayloom` to see the setup guide and copy the project URL with Ctrl+C if Studio is not connected.
+
+## Privacy and game compatibility
+
+Automatic translation may send incoming whispers and other messages to external services. Requesting a translation also sends the draft before you confirm it in chat. [Read the privacy notice](PRIVACY.md#english).
+
+Wayloom reads a visual signal from the foreground game window and uses local font files for replies. Blizzard has not confirmed that this method is permitted. Review the [game terms](https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement) before use.
 
 ## Translation
 
@@ -46,7 +54,15 @@ Studio verifies the update manifest signature and the installer’s SHA-256 hash
 
 ## Язык интерфейса
 
-Studio использует язык Windows, а Companion — язык игры. Если язык не поддерживается, интерфейс откроется на английском. Английский, немецкий, испанский, французский или русский можно выбрать отдельно в настройках Studio и по кнопке «Настройки» под списком модулей аддона. Язык перевода сообщений при этом сохраняется.
+Studio использует язык Windows, а Companion — язык игры. Если язык не поддерживается, интерфейс откроется на английском. Английский, немецкий, испанский, французский, русский, бразильский португальский или упрощённый китайский можно выбрать отдельно в настройках Studio и по кнопке «Настройки» под списком модулей аддона. Язык перевода сообщений при этом сохраняется.
+
+При первой настройке входящие сообщения переводятся на язык игры, если он поддерживается, иначе на английский. Сохранённый выбор остаётся в силе. Если связи со Studio нет, откройте `/wayloom` и скопируйте адрес из справки через Ctrl+C.
+
+## Конфиденциальность и правила игры
+
+Автоматический перевод может передавать внешним сервисам входящие сообщения, включая личные. При запросе перевода черновик тоже передаётся до подтверждения отправки в чат. [Подробнее об обработке сообщений](PRIVACY.md#русский).
+
+Wayloom считывает визуальный сигнал активного окна игры и передаёт ответ через локальные файлы шрифтов. Подтверждения от Blizzard о допустимости этого способа у нас нет. Перед использованием ознакомьтесь с [условиями игры](https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement).
 
 ## Перевод
 
