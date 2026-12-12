@@ -10,6 +10,8 @@ Translate incoming and outgoing WoW Forever chat messages on Windows x64.
 2. Check the game folder. Setup installs Companion if missing. To update an existing copy, select **Update installed add-on**.
 3. Start Studio and restart the game. Enable Wayloom Companion and Wayloom Runtime. Type `/wl status` to check the connection.
 
+Setup enables Windows startup on first install. Change it in Studio settings. Upgrades keep your choice. To repair an existing Companion installation, open **Settings → Reinstall / repair add-on**. A newer or unrecognized copy is left in place.
+
 ## Interface language
 
 Studio uses the Windows display language. Companion uses the game language. Both fall back to English. Choose English, German, Spanish, French or Russian independently in Studio settings and in the add-on’s **Settings** below the module list. This does not change the translation target.
@@ -39,6 +41,8 @@ Studio verifies the update manifest signature and the installer’s SHA-256 hash
 1. В разделе Assets выберите файл `Wayloom-Studio-…-Setup.exe`.
 2. Проверьте путь к игре. Если Companion отсутствует, установщик добавит его. Чтобы обновить уже установленный аддон из комплекта, отметьте «Обновить установленный аддон».
 3. Запустите Studio и перезапустите игру. Оставьте включёнными Wayloom Companion и Wayloom Runtime. Команда `/wl status` показывает состояние связи.
+
+При первой установке Studio включается автозапуск Windows. Его можно отключить в настройках Studio. Обновление сохраняет Ваш выбор. Для восстановления установленного Companion откройте **Настройки → Переустановить / восстановить аддон**. Более новая или неизвестная версия сохраняется.
 
 ## Язык интерфейса
 
