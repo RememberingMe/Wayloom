@@ -1,6 +1,8 @@
+![Wayloom Companion](Wayloom-Cover.png)
+
 # Wayloom Studio
 
-Translate incoming and outgoing WoW Forever chat messages on Windows x64.
+Read group chat in your language and reply in theirs. Wayloom Studio for Windows x64 works with Wayloom Companion to translate WoW Forever chat in 24 languages.
 
 **[Download the latest Windows release](https://github.com/RememberingMe/Wayloom/releases/latest)**
 
@@ -40,7 +42,7 @@ Studio verifies the update manifest signature and the installer’s SHA-256 hash
 
 ## Русский
 
-Перевод входящих и исходящих сообщений в чате WoW Forever для Windows x64.
+Читайте сообщения группы на своём языке и отвечайте на языке собеседника. Wayloom Studio для Windows x64 и аддон Wayloom Companion поддерживают 24 языка перевода чата WoW Forever.
 
 **[Скачать последнюю версию для Windows](https://github.com/RememberingMe/Wayloom/releases/latest)**
 
