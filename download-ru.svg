@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="56" viewBox="0 0 344 56" role="img" aria-label="Скачать для Windows x64">
+  <title>Скачать для Windows x64</title>
+  <defs><linearGradient id="gold" x2="0" y2="1"><stop stop-color="#FFE09B"/><stop offset="1" stop-color="#E9AF4E"/></linearGradient></defs>
+  <rect x="1" y="1" width="342" height="54" rx="12" fill="url(#gold)" stroke="#AD7220"/>
+  <path d="M29 16v16m-7-7 7 7 7-7M19 33v6h20v-6" fill="none" stroke="#201A14" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="54" y="34" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#201A14">Скачать для Windows</text>
+  <rect x="278" y="14" width="50" height="28" rx="7" fill="#29231F"/>
+  <text x="303" y="33" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFE09B">x64</text>
+</svg>
