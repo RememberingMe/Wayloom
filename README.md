@@ -6,9 +6,9 @@
 
 Read group chat in your language and reply in theirs. Wayloom Studio for Windows x64 works with Wayloom Companion to translate WoW Forever chat in 24 languages.
 
-[![Download for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.29/Wayloom-Studio-0.2.29-Setup.exe)
+[![Download for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.30/Wayloom-Studio-0.2.30-Setup.exe)
 
-[Studio 0.2.29 installer (.exe)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.29/Wayloom-Studio-0.2.29-Setup.exe) · [Latest release, portable ZIP and checksums](https://github.com/RememberingMe/Wayloom/releases/latest)
+[Studio 0.2.30 installer (.exe)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.30/Wayloom-Studio-0.2.30-Setup.exe) · [Latest release, portable ZIP and checksums](https://github.com/RememberingMe/Wayloom/releases/latest)
 
 ## Installation
 
@@ -22,7 +22,7 @@ Studio starts with Windows by default. You can turn this off in Studio settings.
 
 ## Interface language
 
-Studio uses the Windows display language. Companion uses the game language. Both fall back to English. Choose English, German, Spanish, French, Russian, Brazilian Portuguese or Simplified Chinese independently in Studio settings and in the add-on’s **Settings** below the module list. This does not change the translation target.
+Choose the Studio language in Setup, when confirming a manual update from Studio 0.2.30 or later, or in Settings. Automatic follows the Windows display language. Companion uses the game language. Both fall back to English. Choose English, German, Spanish, French, Russian, Brazilian Portuguese or Simplified Chinese independently in Studio settings and in the add-on’s **Settings** below the module list. This does not change the translation target.
 
 On first setup, incoming translation uses the game language when supported, otherwise English. Existing choices are kept. Open `/wayloom` to see the setup guide and copy the project URL with Ctrl+C if Studio is not connected.
 
@@ -40,11 +40,11 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 ## Updates
 
-**Studio 0.2.29 checks GitHub on startup and every 12 hours while running.** It downloads updates in the background. Studio waits for active translations, then installs the verified update and restarts in the tray, even while WoW is running. Translation may pause briefly. You can keep playing. If the new app fails its startup check, the updater attempts to restore the previous version.
+**Studio 0.2.30 checks GitHub on startup and every 12 hours while running.** It downloads updates in the background. Studio waits for active translations, then installs the verified update and restarts in the tray, even while WoW is running. Translation may pause briefly. You can keep playing. If the new app fails its startup check, the updater attempts to restore the previous version.
 
 Automatic updates are on by default. You can turn them off in **Settings** and still use **Check for updates** from the tray. Update Wayloom Companion separately through CurseForge.
 
-**Upgrading from 0.2.28 or earlier?** Use the tray menu once to install 0.2.29, or download the installer above if your version has no update option.
+**Upgrading from 0.2.28 or earlier?** Use the tray menu once to install 0.2.30, or download the installer above if your version has no update option.
 
 Studio verifies the update manifest signature and the installer’s SHA-256 hash. The installer has no Windows publisher signature. This repository distributes compiled releases.
 
@@ -54,9 +54,9 @@ Studio verifies the update manifest signature and the installer’s SHA-256 hash
 
 Читайте сообщения группы на своём языке и отвечайте на языке собеседника. Wayloom Studio для Windows x64 и аддон Wayloom Companion поддерживают 24 языка перевода чата WoW Forever.
 
-[![Скачать для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.29/Wayloom-Studio-0.2.29-Setup.exe)
+[![Скачать для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.30/Wayloom-Studio-0.2.30-Setup.exe)
 
-[Установщик Studio 0.2.29 (.exe)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.29/Wayloom-Studio-0.2.29-Setup.exe) · [Последний выпуск, ZIP и контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest)
+[Установщик Studio 0.2.30 (.exe)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.30/Wayloom-Studio-0.2.30-Setup.exe) · [Последний выпуск, ZIP и контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest)
 
 ## Установка
 
@@ -70,7 +70,7 @@ Studio verifies the update manifest signature and the installer’s SHA-256 hash
 
 ## Язык интерфейса
 
-Studio использует язык Windows, а Companion — язык игры. Если язык не поддерживается, интерфейс откроется на английском. Английский, немецкий, испанский, французский, русский, бразильский португальский или упрощённый китайский можно выбрать отдельно в настройках Studio и по кнопке «Настройки» под списком модулей аддона. Язык перевода сообщений при этом сохраняется.
+Выберите язык Studio в установщике, в настройках или при подтверждении ручного обновления из Studio 0.2.30 и новее. В автоматическом режиме Studio использует язык Windows, а Companion — язык игры. Если язык не поддерживается, интерфейс откроется на английском. Английский, немецкий, испанский, французский, русский, бразильский португальский или упрощённый китайский можно выбрать отдельно в настройках Studio и по кнопке «Настройки» под списком модулей аддона. Язык перевода сообщений при этом сохраняется.
 
 При первой настройке входящие сообщения переводятся на язык игры, если он поддерживается, иначе на английский. Сохранённый выбор остаётся в силе. Если связи со Studio нет, откройте `/wayloom` и скопируйте адрес из справки через Ctrl+C.
 
@@ -88,11 +88,11 @@ Wayloom считывает визуальный сигнал активного 
 
 ## Обновления
 
-**Studio 0.2.29 проверяет GitHub при запуске и каждые 12 часов работы.** Обновления загружаются в фоне. Studio дожидается завершения текущих переводов, устанавливает проверенную версию и перезапускается в трее. Можно продолжать играть в WoW. Во время перезапуска возможна короткая пауза в переводе. Если новая версия не проходит проверку запуска, установщик пытается восстановить предыдущую.
+**Studio 0.2.30 проверяет GitHub при запуске и каждые 12 часов работы.** Обновления загружаются в фоне. Studio дожидается завершения текущих переводов, устанавливает проверенную версию и перезапускается в трее. Можно продолжать играть в WoW. Во время перезапуска возможна короткая пауза в переводе. Если новая версия не проходит проверку запуска, установщик пытается восстановить предыдущую.
 
 Автообновление включено по умолчанию. Его можно отключить в **Настройках**. Пункт **Проверить обновления** в трее останется доступен. Обновляйте Wayloom Companion отдельно через CurseForge.
 
-**У Вас Studio 0.2.28 или более ранняя версия?** Один раз установите 0.2.29 через меню в трее. Если в меню нет проверки обновлений, скачайте установщик по ссылке выше.
+**У Вас Studio 0.2.28 или более ранняя версия?** Один раз установите 0.2.30 через меню в трее. Если в меню нет проверки обновлений, скачайте установщик по ссылке выше.
 
 Studio проверяет подпись манифеста обновления и SHA-256 установщика. Это не подпись издателя Windows. В репозитории размещаются готовые выпуски приложения.
 
