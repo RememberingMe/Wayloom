@@ -2,17 +2,23 @@
 
 # Wayloom Studio
 
+**English** · [Русский](#русский)
+
 Read group chat in your language and reply in theirs. Wayloom Studio for Windows x64 works with Wayloom Companion to translate WoW Forever chat in 24 languages.
 
-**[Download the latest Windows release](https://github.com/RememberingMe/Wayloom/releases/latest)**
+[![Download for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.27/Wayloom-Studio-0.2.27-Setup.exe)
+
+[Studio 0.2.27 installer (.exe)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.27/Wayloom-Studio-0.2.27-Setup.exe) · [Latest release, portable ZIP and checksums](https://github.com/RememberingMe/Wayloom/releases/latest)
 
 ## Installation
 
-1. Under Assets, select `Wayloom-Studio-…-Setup.exe`.
-2. Check the game folder. Setup installs Companion if missing. To update an existing copy, select **Update installed add-on**.
-3. Start Studio and restart the game. Enable Wayloom Companion and Wayloom Runtime. Type `/wl status` to check the connection.
+1. Run the installer above and confirm your WoW Forever folder.
+2. **Already have Wayloom Companion?** Keep it. Otherwise, install [Wayloom Companion from CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator). If you don’t use CurseForge, select the optional bundled copy during your first Studio installation.
+3. Keep Studio running and restart WoW. Enable **Wayloom Companion** and **Wayloom Runtime** in the add-on list. Type `/wl status` in chat to check the connection.
 
-Setup enables Windows startup on first install. Change it in Studio settings. Upgrades keep your choice. To repair an existing Companion installation, open **Settings → Reinstall / repair add-on**. A newer or unrecognized copy is left in place.
+**Studio and Companion update separately.** Updating Studio leaves the in-game add-on untouched. Use CurseForge to keep Companion up to date. Studio settings show the installed add-on version, compatibility and available manual installation or repair options.
+
+Studio starts with Windows by default. You can turn this off in Studio settings. Updates keep your choice.
 
 ## Interface language
 
@@ -44,15 +50,19 @@ Studio verifies the update manifest signature and the installer’s SHA-256 hash
 
 Читайте сообщения группы на своём языке и отвечайте на языке собеседника. Wayloom Studio для Windows x64 и аддон Wayloom Companion поддерживают 24 языка перевода чата WoW Forever.
 
-**[Скачать последнюю версию для Windows](https://github.com/RememberingMe/Wayloom/releases/latest)**
+[![Скачать для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.27/Wayloom-Studio-0.2.27-Setup.exe)
+
+[Установщик Studio 0.2.27 (.exe)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.27/Wayloom-Studio-0.2.27-Setup.exe) · [Последний выпуск, ZIP и контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest)
 
 ## Установка
 
-1. В разделе Assets выберите файл `Wayloom-Studio-…-Setup.exe`.
-2. Проверьте путь к игре. Если Companion отсутствует, установщик добавит его. Чтобы обновить уже установленный аддон из комплекта, отметьте «Обновить установленный аддон».
-3. Запустите Studio и перезапустите игру. Оставьте включёнными Wayloom Companion и Wayloom Runtime. Команда `/wl status` показывает состояние связи.
+1. Запустите установщик и проверьте путь к папке WoW Forever.
+2. **Wayloom Companion уже установлен?** Оставьте его как есть. Если аддона ещё нет, [установите его через CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator). Если Вы не пользуетесь CurseForge, при первой установке Studio можно выбрать аддон из комплекта.
+3. Оставьте Studio запущенной и перезапустите WoW. В списке аддонов включите **Wayloom Companion** и **Wayloom Runtime**. Чтобы проверить связь, введите в чате `/wl status`.
 
-При первой установке Studio включается автозапуск Windows. Его можно отключить в настройках Studio. Обновление сохраняет Ваш выбор. Для восстановления установленного Companion откройте **Настройки → Переустановить / восстановить аддон**. Более новая или неизвестная версия сохраняется.
+**Studio и Companion обновляются отдельно.** При обновлении Studio файлы аддона в игре остаются без изменений. Обновляйте Companion через CurseForge. В настройках Studio можно проверить версию и совместимость аддона, а также увидеть доступные варианты ручной установки или восстановления.
+
+По умолчанию Studio запускается вместе с Windows. Автозапуск можно отключить в настройках Studio. При обновлении Ваш выбор сохранится.
 
 ## Язык интерфейса
 
