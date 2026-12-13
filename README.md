@@ -6,17 +6,17 @@
 
 Read group chat in your language and reply in theirs. Wayloom Studio for Windows x64 works with Wayloom Companion to translate WoW Forever chat in 24 languages.
 
-[![Download for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.27/Wayloom-Studio-0.2.27-Setup.exe)
+[![Download for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.28/Wayloom-Studio-0.2.28-Setup.exe)
 
-[Studio 0.2.27 installer (.exe)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.27/Wayloom-Studio-0.2.27-Setup.exe) · [Latest release, portable ZIP and checksums](https://github.com/RememberingMe/Wayloom/releases/latest)
+[Studio 0.2.28 installer (.exe)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.28/Wayloom-Studio-0.2.28-Setup.exe) · [Latest release, portable ZIP and checksums](https://github.com/RememberingMe/Wayloom/releases/latest)
 
 ## Installation
 
 1. Run the installer above and confirm your WoW Forever folder.
-2. **Already have Wayloom Companion?** Keep it. Otherwise, install [Wayloom Companion from CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator). If you don’t use CurseForge, select the optional bundled copy during your first Studio installation.
+2. **Wayloom Companion is required and installs separately.** If Setup shows a green indicator for the add-on, skip to step 3. Otherwise, search for **Wayloom Companion** in the CurseForge app for WoW Forever or [download the ZIP from CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) and extract the `WayloomCompanion` folder into `_forever_\Interface\AddOns`.
 3. Keep Studio running and restart WoW. Enable **Wayloom Companion** and **Wayloom Runtime** in the add-on list. Type `/wl status` in chat to check the connection.
 
-**Studio and Companion update separately.** Updating Studio leaves the in-game add-on untouched. Use CurseForge to keep Companion up to date. Studio settings show the installed add-on version, compatibility and available manual installation or repair options.
+**Studio updates leave Companion untouched.** Update the add-on through CurseForge. Studio settings show its version and compatibility. If the add-on is missing, settings offer a link to the ZIP files and a button to open the CurseForge app when detected.
 
 Studio starts with Windows by default. You can turn this off in Studio settings. Updates keep your choice.
 
@@ -50,17 +50,17 @@ Studio verifies the update manifest signature and the installer’s SHA-256 hash
 
 Читайте сообщения группы на своём языке и отвечайте на языке собеседника. Wayloom Studio для Windows x64 и аддон Wayloom Companion поддерживают 24 языка перевода чата WoW Forever.
 
-[![Скачать для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.27/Wayloom-Studio-0.2.27-Setup.exe)
+[![Скачать для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.28/Wayloom-Studio-0.2.28-Setup.exe)
 
-[Установщик Studio 0.2.27 (.exe)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.27/Wayloom-Studio-0.2.27-Setup.exe) · [Последний выпуск, ZIP и контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest)
+[Установщик Studio 0.2.28 (.exe)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.28/Wayloom-Studio-0.2.28-Setup.exe) · [Последний выпуск, ZIP и контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest)
 
 ## Установка
 
 1. Запустите установщик и проверьте путь к папке WoW Forever.
-2. **Wayloom Companion уже установлен?** Оставьте его как есть. Если аддона ещё нет, [установите его через CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator). Если Вы не пользуетесь CurseForge, при первой установке Studio можно выбрать аддон из комплекта.
+2. **Для перевода нужен аддон Wayloom Companion. Он устанавливается отдельно.** Если индикатор аддона зелёный, переходите к шагу 3. Если красный, найдите **Wayloom Companion** в приложении CurseForge для WoW Forever или [скачайте ZIP с сайта CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) и распакуйте папку `WayloomCompanion` в `_forever_\Interface\AddOns`.
 3. Оставьте Studio запущенной и перезапустите WoW. В списке аддонов включите **Wayloom Companion** и **Wayloom Runtime**. Чтобы проверить связь, введите в чате `/wl status`.
 
-**Studio и Companion обновляются отдельно.** При обновлении Studio файлы аддона в игре остаются без изменений. Обновляйте Companion через CurseForge. В настройках Studio можно проверить версию и совместимость аддона, а также увидеть доступные варианты ручной установки или восстановления.
+**Обновление Studio сохраняет файлы Companion в игре.** Обновляйте аддон через CurseForge. В настройках Studio видны версия и совместимость аддона. Если аддон отсутствует, там появится ссылка на ZIP и кнопка запуска приложения CurseForge, если оно обнаружено.
 
 По умолчанию Studio запускается вместе с Windows. Автозапуск можно отключить в настройках Studio. При обновлении Ваш выбор сохранится.
 
