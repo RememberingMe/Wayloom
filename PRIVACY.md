@@ -1,6 +1,6 @@
 # Wayloom privacy notice
 
-**15 December 2026 · Studio 0.2.32 and Companion 0.2.30**
+**17 December 2026 · Studio 0.2.49 and Companion 0.2.39**
 
 ## English
 
@@ -10,13 +10,17 @@
 
 - Studio sends the text, the target language and a source language or auto-detection setting over HTTPS. The add-on substitutes placeholders for supported game links. Sender and recipient fields are not required by the translation request, but names and other information in the message itself can be sent.
 - Translation requests go directly to Google Translate (`translate.googleapis.com`, with text in the request URL) or LibreTranslate instances (`translate.cutie.dating`, `translate.fedilab.app`, with text in the request body). Retries can send the same text to more than one service. These operators can see your IP address and may retain requests under their own policies. Wayloom does not control their retention.
-- At startup and on manual update checks, Studio contacts GitHub for release metadata. The request identifies the Studio version. GitHub can see network information such as the IP address. Update checks do not require chat content.
+- At startup, during scheduled checks and when you check for updates, Studio contacts GitHub for release metadata. The request identifies the Studio version. GitHub can see network information such as the IP address. Update checks do not require chat content.
+
+When first started without preconfigured access, Studio automatically registers over HTTPS with Wayloom, even if the Auction module is off. It sends a random installation secret and protocol version, then reuses that secret and the server-assigned installation ID to renew access. The server can use this ID to trace verified requests and revoke access. Registration does not send character names, hardware identifiers or chat. Windows protects the local credentials for your account. Diagnostic logs can contain the installation ID. Do not share your data directory.
+
+The optional Auction module retrieves a public signed index and a compressed snapshot for the active market from GitHub over HTTPS. GitHub can see the requested file, network address and Studio version. Public downloads use no Wayloom credential. Verified price files are cached locally. For fallback, Studio sends market identifiers, requested item keys or synchronization cursors to the Wayloom server using its installation credential. The server can see the requesting IP address.
 
 ### What happens locally
 
 Studio reads a strip up to 640 pixels wide and one pixel high at the top of the active game window to decode signals from Companion. It returns translation data through locally generated font files in the add-on directory. Translation providers receive text, not screen images. The game and Studio must be running for this exchange.
 
-**Local translation memory is on by default.** Studio 0.2.32 with Companion 0.2.30 saves eligible successful translations of incoming shared chat (including group, guild, officer and community channels). Saved data includes the translated text, source language and a hash of the full request and target language. The translation itself can contain personal information. Whispers, Battle.net conversations, outgoing drafts, tests and unclassified requests do not use this memory. This does not exclude these messages from online translation.
+**Local translation memory is on by default.** Studio 0.2.49 with Companion 0.2.39 saves eligible successful translations of incoming shared chat (including group, guild, officer and community channels). Saved data includes the translated text, source language and a hash of the full request and target language. The translation itself can contain personal information. Whispers, Battle.net conversations, outgoing drafts, tests and unclassified requests do not use this memory. This does not exclude these messages from online translation.
 
 Memory is shared across characters using this Studio profile. Windows protects the file for the current user. If protection is unavailable, new translations stay in RAM only. The least recently used entries are removed at 20,000 entries or 20 MB. Entries have no fixed expiry. Clear memory or disable it in Studio Settings to remove saved records. Use Translator → Chat channels in Companion to stop future translation of selected channels. This does not erase existing entries.
 
@@ -36,13 +40,17 @@ Use `/wayloom` to disable the Translator module, or pause or exit Studio to stop
 
 - Studio отправляет по HTTPS текст, язык перевода и исходный язык или параметр автоопределения. Поддерживаемые игровые ссылки аддон заменяет метками. Для запроса перевода не нужны отдельные поля с именами отправителя и получателя, но имена и другие сведения внутри текста могут быть переданы.
 - Запросы идут напрямую в Google Translate (`translate.googleapis.com`, текст в адресе запроса) или на серверы LibreTranslate (`translate.cutie.dating`, `translate.fedilab.app`, текст в теле запроса). При повторных попытках один текст может попасть к нескольким провайдерам. Они видят IP-адрес и могут сохранять запросы по собственным правилам. Wayloom не контролирует сроки их хранения.
-- При запуске и ручной проверке обновлений Studio запрашивает сведения о выпуске на GitHub. Запрос содержит версию Studio. GitHub видит сетевые данные, включая IP-адрес. Для проверки обновлений текст чата не требуется.
+- При запуске, плановой и ручной проверке обновлений Studio запрашивает сведения о выпуске на GitHub. Запрос содержит версию Studio. GitHub видит сетевые данные, включая IP-адрес. Для проверки обновлений текст чата не требуется.
+
+При первом запуске без готового доступа Studio автоматически регистрируется на сервере Wayloom по HTTPS, даже если модуль аукциона выключен. Она передаёт случайный секрет установки и версию протокола. При продлении доступа Studio использует тот же секрет и выданный сервером ID установки. По этому ID сервер может находить проверенные запросы и отзывать доступ. Регистрация не передаёт имена персонажей, идентификаторы оборудования или чат. Windows защищает локальные ключи в профиле пользователя. ID установки может содержаться в диагностическом журнале. Не передавайте другим людям папку данных.
+
+Модуль аукциона скачивает с GitHub по HTTPS публичный подписанный индекс и сжатый файл активного рынка. GitHub видит запрошенный файл, сетевой адрес и версию Studio. Публичные файлы скачиваются без учётных данных Wayloom. Проверенные цены сохраняются на компьютере. Для резервного чтения Studio передаёт серверу Wayloom сведения о рынке, ключи предметов или курсоры синхронизации с индивидуальными учётными данными установки. Сервер видит IP-адрес подключения.
 
 ### Что происходит на компьютере
 
 Studio считывает полосу высотой в один пиксель и шириной до 640 пикселей вверху активного окна игры, чтобы распознать сигналы Companion. Обратно данные перевода передаются через локально создаваемые файлы шрифтов в папке аддона. Провайдеры перевода получают текст без снимков экрана. Для обмена должны работать игра и Studio.
 
-**Локальная память переводов включена по умолчанию.** Studio 0.2.32 с Companion 0.2.30 запоминает подходящие успешные переводы входящих сообщений из общих и групповых чатов, включая гильдию, офицерский чат и сообщества. Сохраняются перевод, исходный язык и хеш полного запроса с языком перевода. Сам перевод может содержать личные данные. Личные сообщения, беседы Battle.net, исходящие черновики, тесты и запросы неизвестного типа не используют эту память. При этом они могут передаваться внешним сервисам для перевода.
+**Локальная память переводов включена по умолчанию.** Studio 0.2.49 с Companion 0.2.39 запоминает подходящие успешные переводы входящих сообщений из общих и групповых чатов, включая гильдию, офицерский чат и сообщества. Сохраняются перевод, исходный язык и хеш полного запроса с языком перевода. Сам перевод может содержать личные данные. Личные сообщения, беседы Battle.net, исходящие черновики, тесты и запросы неизвестного типа не используют эту память. При этом они могут передаваться внешним сервисам для перевода.
 
 Память общая для персонажей одного профиля Studio. Windows шифрует файл для текущего пользователя. Если шифрование недоступно, новые записи остаются только в оперативной памяти. При достижении 20 000 записей или 20 МБ удаляются те, которыми дольше всего не пользовались. Фиксированного срока хранения нет. Очистить память или отключить её с удалением записей можно в настройках Studio. В аддоне «Переводчик → Каналы чата» можно отключить перевод выбранных каналов. Это не удаляет ранее сохранённые записи.
 
