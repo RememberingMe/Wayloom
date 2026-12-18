@@ -2,85 +2,96 @@
 
 # Wayloom Studio
 
-**English** · [Русский](#русский)　|　[Get started](#get-started) · [Chat](#chat-translation) · [Auction](#auction-prices) · [Updates](#updates)
+**English** · [Русский](#русский)　|　[Setup](#get-started) · [Chat](#chat-translation) · [Auction](#auction-prices) · [What’s new](https://github.com/RememberingMe/Wayloom/releases/latest)
 
-**Read party chat in your language. Reply in theirs. Check the value of your loot before you leave the dungeon.**
+## Join the group, whatever language they speak
 
-Wayloom Studio for Windows x64 works with the Wayloom Companion add-on in **WoW Forever**. Translate chat in 24 languages and see auction prices in item tooltips on supported markets.
+Read a party message in your own language, reply in theirs and check what your loot is worth before you leave the dungeon. **Wayloom Studio** runs on Windows. **Wayloom Companion** brings both features into WoW Forever.
 
-[![Download for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.49/Wayloom-Studio-0.2.49-Setup.exe)
+[![Download the latest Wayloom Studio for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe)
 
-[Studio 0.2.49 installer](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.49/Wayloom-Studio-0.2.49-Setup.exe) · [Companion on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP and checksums](https://github.com/RememberingMe/Wayloom/releases/latest)
+[Latest Windows installer (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Get the add-on on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP and checksums](https://github.com/RememberingMe/Wayloom/releases/latest)
+
+> **In party chat**  
+> Mira　¿Necesitas ayuda con esa misión?  
+> **Wayloom**　Do you need help with that quest?
+>
+> **Your reply**　Yes, meet me at the bridge.  
+> **Preview**　Sí, nos vemos en el puente.
+
+Press **Shift+Enter** to preview your reply. Press **Enter** when you’re ready to send it.
 
 ## Get started
 
-1. **Install Studio.** Run Setup and confirm your WoW Forever folder.
-2. **Install Companion separately.** If Setup shows the add-on in green, it’s already installed. Otherwise, find **Wayloom Companion** in the CurseForge app for WoW Forever or extract the `WayloomCompanion` folder from the [add-on ZIP](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) into `_forever_\Interface\AddOns`.
-3. **Connect in game.** Leave Studio running, restart WoW and enable **Wayloom Companion** and **Wayloom Runtime** in the add-on list. Type `/wl status` to check the connection. Open `/wayloom` for the setup guide and modules.
+1. **Install Studio** and confirm your WoW Forever folder. Leave Studio running in the Windows tray.
+2. **Install [Wayloom Companion](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all)** separately through CurseForge. For a manual install, extract the `WayloomCompanion` folder into `_forever_\Interface\AddOns`.
+3. **Restart WoW.** Enable **Wayloom Companion** and **Wayloom Runtime** in AddOns. In Companion 0.2.40, review the welcome screen and confirm online translation if you want to use it. Open `/wayloom` to choose your languages.
+
+Use `/wl status` to check the connection. Keep WoW in the foreground for translation.
 
 ## Chat translation
 
-Companion can translate incoming chat automatically. Its game glossary helps with abbreviations like `LFM` in group searches and `WTB PORT TO ORGRI` in trade chat. Choose which channels to translate under **Translator → Chat channels**.
+**24 translation languages.** See translations under the original messages, keep game links handy and choose which channels to translate. You can read in one language and write to your group in another.
 
-| Action | In the chat box |
+The game glossary helps with trade chat and group searches. For example, `WTB PORT TO ORGRI` means “I want to buy a portal to Orgrimmar.” If an enchanter offers a service `for tips`, you choose how much to pay.
+
+| In the chat box | What happens |
 | --- | --- |
-| Preview a reply in another language | Type a draft and press **Shift+Enter** or click the translation button |
-| Send the reply after reviewing it | Press **Enter** |
-| Change the target language or restore a draft | Right-click the button |
-| Open add-on settings | Shift+right-click the button |
+| **Shift+Enter** or click the book | Preview the translation of your draft |
+| **Enter** after review | Send the message |
+| Right-click the book | Choose a language or restore your draft |
+| Shift+right-click the book | Open add-on settings |
 
-Keep WoW in the foreground during translation. Online translation can send text to Google or LibreTranslate, including incoming whispers and drafts you choose to translate. [Privacy details](PRIVACY.md#english)
+Online translation can send incoming messages, including whispers, and requested drafts to Google or LibreTranslate before you send a reply. [How your text is handled](PRIVACY.md#english)
 
 ## Auction prices
 
-**Optional pilot** · Requires Studio 0.2.49 and Companion 0.2.39. Check [CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) for the separate add-on release.
+**Sell it now or save it for the auction house?** Hover over an item to see the lowest known buyout per item for your faction. No manual scan required.
 
-Type `/wayloom` and turn on **Auction**. Hover over an item in your bags to see the lowest buyout in the latest available snapshot for your faction. No auction scan is required. The module is off by default.
+| Example from Forever EU PvE | Horde | Alliance |
+| --- | ---: | ---: |
+| Linen Cloth · one piece | 22 copper | 21 copper |
 
-| Example tooltip · Recipe: Superior Mana Potion | What it means |
-| --- | --- |
-| **Wayloom**　1g 67s 99c | The snapshot is recent. Its age appears starting at 31 minutes. |
-| **Wayloom (wait)**　1g 67s 99c | Waiting for a price. A saved price stays visible if available. |
-| **Wayloom (37 minutes)**　1g 67s 99c | The snapshot was taken 37 minutes ago. Live listings may have changed. |
+*Observed in two separate faction snapshots. Current listings can differ.* The pilot covers **Forever EU PvE** for both factions and **Forever EU PvP** for the Horde.
 
-**Pilot markets** · Forever EU PvE — Alliance and Horde · Forever EU PvP — Horde
+### New in Studio 0.2.50 with Companion 0.2.40
 
-Studio matches your market and the exact item variant. When a price needs checking, hovering for **0.6 seconds** gives it priority over background updates. You can move the pointer away. Chat translation always comes first.
+- **Before you log in.** Leave Studio running with WoW closed. It can prepare prices for up to eight previously visited markets. If a matching price is ready, you can see it on your first hover.
+- **While you play.** New loot gets checked before the rest of your bags. Pause on an item for half a second to move a needed check to the front of the auction queue. Chat translation keeps priority.
+- **For each character.** Open `/wayloom` → **Auction** → **My interests** to see frequently and recently viewed items. Remove anything you no longer follow.
+- **After a search.** A search at your faction’s auction house can refresh the saved buyout. The price stays available after you close the window or use `/reload`.
 
 <details>
-<summary>How do prices get to my game?</summary>
+<summary>Reading the tooltip and checking for updates</summary>
 
-Studio downloads public snapshots from GitHub, verifies their signatures and saves them on your PC. Players don’t upload prices. If a snapshot or an item is unavailable, Studio can check the Wayloom server. A missing price won’t be filled in from another faction or a different suffix.
+| Label | Meaning |
+| --- | --- |
+| **Wayloom** | The price is less than 31 minutes old. |
+| **Wayloom (wait)** | A check is pending. The saved amount stays visible when available. |
+| **Wayloom (37 minutes)** | The snapshot or in-game observation is 37 minutes old. |
 
-Studio requests individual server access automatically on first launch, even with Auction off. Pilot capacity limits fallback access. Anyone can download the public snapshots.
+Auction is enabled on new profiles. Updates preserve your setting. Studio verifies public snapshots from GitHub and can ask the Wayloom server for missing data. Public downloads are available without an installation ID. Studio requests individual fallback access automatically on first launch, even with Auction off. Fallback capacity is limited. Players don’t upload prices.
 
 </details>
 
 ## Updates
 
-Studio checks GitHub at startup and every 12 hours. Automatic updates are on by default. Studio waits for active translations to finish, installs the verified update and restarts in the tray. Translation may pause briefly while you keep playing. If startup fails, the updater tries to restore the previous version.
-
-**Update Companion separately through CurseForge.** Studio settings show the installed add-on version and compatibility. You can also disable automatic updates or Windows startup there. **Check for updates** remains available in the tray.
+Studio checks for updates at startup and every hour when automatic updates are enabled. It waits for active translations to finish before installing. Translation may pause briefly while Studio restarts. **Update [Companion on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) separately.**
 
 <details>
-<summary>Older versions and installer verification</summary>
+<summary>Settings, older versions and installer verification</summary>
 
-On Studio 0.2.28 or earlier, update once from the tray menu or use the installer above. Studio verifies the update manifest signature and installer SHA-256. The installer has no Windows publisher signature. This repository distributes compiled releases.
+Studio starts with Windows by default. Change startup, automatic updates or the interface language in Settings. You can also check for updates from the tray. On Studio 0.2.28 or earlier, update once from the tray or use the installer above.
 
-</details>
+Studio verifies the update manifest signature and the installer’s SHA-256. The installer has no Windows publisher signature. The versioned Setup and `Wayloom-Studio-Setup.exe` in this release are identical.
 
-<details>
-<summary>Interface and translation languages</summary>
-
-Choose the Studio interface language in Setup or Settings and the Companion interface language in Settings below the module list. Both offer English, German, Spanish, French, Russian, Brazilian Portuguese and Simplified Chinese. Automatic follows Windows in Studio and WoW in Companion, with English as the fallback.
-
-Incoming translation initially uses the game language when supported, otherwise English. Changing the interface language keeps your translation settings.
+Studio and Companion have seven interface languages. Automatic follows Windows in Studio and the game language in Companion. You can select the interface language independently of translation.
 
 </details>
 
 ## Privacy and game compatibility
 
-Studio remembers exact translations of eligible shared chat on this PC by default, up to 20,000 entries or 20 MB. Whispers, Battle.net chats, drafts and tests are excluded from this memory. Clear it or turn it off in Settings to delete saved translations. Avoid translating sensitive text. [Read the privacy notice](PRIVACY.md#english).
+Studio remembers eligible shared chat translations locally by default, up to 20,000 entries or 20 MB. Whispers, Battle.net chats, drafts and tests are excluded from this memory. Clear it or turn it off in Settings to delete saved translations. Avoid translating sensitive text. [Privacy notice](PRIVACY.md#english)
 
 Wayloom reads a visual signal from the foreground game window and uses local font files for replies. Blizzard has not confirmed that this method is permitted. Review the [game terms](https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement) before use.
 
@@ -88,85 +99,95 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 ## Русский
 
-[English](#wayloom-studio)　|　[Установка](#установка) · [Перевод](#перевод-чата) · [Аукцион](#цены-аукциона) · [Обновления](#обновления)
+[English](#wayloom-studio)　|　[Установка](#установка) · [Чат](#перевод-чата) · [Аукцион](#цены-аукциона) · [Что нового](https://github.com/RememberingMe/Wayloom/releases/latest)
 
-**Читайте чат группы на своём языке, отвечайте на языке собеседника и узнавайте цену добычи прямо в подземелье.**
+### Играйте вместе, даже если говорите на разных языках
 
-Wayloom Studio для Windows x64 работает вместе с аддоном Wayloom Companion в **WoW Forever**. Перевод чата доступен на 24 языках. На поддерживаемых рынках в подсказках предметов можно увидеть цены аукциона.
+Читайте чат группы на своём языке, отвечайте на языке собеседника и узнавайте цену добычи прямо в подземелье. **Wayloom Studio** работает на компьютере, а **аддон Wayloom Companion** показывает переводы и цены в WoW Forever.
 
-[![Скачать для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.49/Wayloom-Studio-0.2.49-Setup.exe)
+[![Скачать последнюю версию Wayloom Studio для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe)
 
-[Установщик Studio 0.2.49](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.49/Wayloom-Studio-0.2.49-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [ZIP и контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest)
+[Последний установщик для Windows (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [ZIP и контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest)
+
+> **В чате группы**  
+> Mira　Need a hand with that quest?  
+> **Wayloom**　Помочь тебе с этим заданием?
+>
+> **Ваш ответ**　Да, встретимся у моста.  
+> **Предпросмотр**　Yes, meet me at the bridge.
+
+Нажмите **Shift+Enter**, чтобы увидеть перевод своего ответа. Прочитайте и отправьте его клавишей **Enter**.
 
 ### Установка
 
-1. **Установите Studio.** Запустите установщик и проверьте путь к папке WoW Forever.
-2. **Установите аддон отдельно.** Зелёный индикатор в установщике означает, что аддон уже есть. Если его нет, найдите **Wayloom Companion** в приложении CurseForge для WoW Forever или распакуйте папку `WayloomCompanion` из [ZIP с CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) в `_forever_\Interface\AddOns`.
-3. **Проверьте связь в игре.** Оставьте Studio запущенной, перезапустите WoW и включите **Wayloom Companion** и **Wayloom Runtime** в списке аддонов. Введите `/wl status` для проверки связи. Команда `/wayloom` открывает справку и настройки модулей.
+1. **Установите Studio** и проверьте путь к папке WoW Forever. Оставьте приложение запущенным в трее Windows.
+2. **Установите [аддон Wayloom Companion](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all)** отдельно через CurseForge. При ручной установке распакуйте папку `WayloomCompanion` в `_forever_\Interface\AddOns`.
+3. **Перезапустите WoW.** Включите **Wayloom Companion** и **Wayloom Runtime** в списке аддонов. В аддоне 0.2.40 прочитайте приветствие и подтвердите онлайн-перевод, если хотите им пользоваться. Для выбора языков введите `/wayloom`.
+
+Проверить связь со Studio можно командой `/wl status`. Во время перевода окно WoW должно быть активным.
 
 ### Перевод чата
 
-Аддон может автоматически переводить входящие сообщения. Игровой словарь помогает понять сокращения в объявлениях о наборе группы и торговле. Например, `WTB PORT TO ORGRI` означает «Куплю портал в Оргриммар». В настройках переводчика можно выбрать каналы чата.
+**24 языка перевода.** Перевод появляется под исходной строкой. Игровые ссылки остаются под рукой. Можно выбрать каналы чата и задать разные языки для чтения и ответа.
 
-| Что хотите сделать | Действие в поле чата |
+Игровой словарь помогает понять сокращения в торговом чате и объявлениях о наборе группы. Например, `WTB PORT TO ORGRI` означает «Куплю портал в Оргриммар». Если зачарователь пишет `Enchanting for tips`, размер платы за чары выбираете вы.
+
+| Действие в чате | Результат |
 | --- | --- |
-| Посмотреть перевод перед отправкой | Напишите сообщение и нажмите **Shift+Enter** или кнопку перевода |
-| Отправить проверенный текст | Нажмите **Enter** |
-| Выбрать язык или вернуть черновик | Щёлкните по кнопке перевода правой кнопкой мыши |
-| Открыть настройки аддона | **Shift+ПКМ** по кнопке перевода |
+| **Shift+Enter** или щелчок по книге | Посмотреть перевод черновика |
+| **Enter** после проверки | Отправить сообщение |
+| ПКМ по книге | Выбрать язык или вернуть черновик |
+| Shift+ПКМ по книге | Открыть настройки аддона |
 
-Во время перевода окно WoW должно быть активным. Studio может передавать текст в Google или LibreTranslate. Это касается и входящих личных сообщений, и черновиков, для которых вы запросили перевод. [Подробнее о конфиденциальности](PRIVACY.md#русский)
+Для онлайн-перевода Studio может передавать в Google или LibreTranslate входящие сообщения, включая личные. Черновик передаётся при запросе перевода, ещё до отправки в чат. [Как обрабатывается текст](PRIVACY.md#русский)
 
 ### Цены аукциона
 
-**Пилотный модуль** · Нужны Studio 0.2.49 и Companion 0.2.39. Аддон выходит отдельно на [CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all).
+**Продать торговцу или оставить для аукциона?** Наведите курсор на добычу. В подсказке появится последняя известная минимальная цена выкупа за штуку для вашей фракции. Для этого не нужно сканировать аукцион вручную.
 
-Введите `/wayloom` и включите **«Аукцион»**. Наведите курсор на предмет в сумке, чтобы увидеть минимальную цену выкупа по последнему доступному снимку аукциона вашей фракции. Самостоятельно сканировать аукцион не нужно. По умолчанию модуль выключен.
+| Пример из игры на Forever EU PvE | Орда | Альянс |
+| --- | ---: | ---: |
+| Льняной материал · 1 шт. | 22 медные | 21 медная |
 
-| Пример подсказки · Рецепт: высшее зелье маны | Что означает строка |
-| --- | --- |
-| **Wayloom**　1 зол. 67 сер. 99 мед. | Снимку меньше 31 минуты. Возраст пока скрыт. |
-| **Wayloom (wait)**　1 зол. 67 сер. 99 мед. | Аддон ждёт цену. Если цена уже была известна, она остаётся на экране. |
-| **Wayloom (37 мин.)**　1 зол. 67 сер. 99 мед. | Снимок сделан 37 минут назад. За это время цены на аукционе могли измениться. |
+*Пример из двух снимков разных фракций. Текущие цены могут отличаться.* В пилоте доступны **Forever EU PvE** для обеих фракций и **Forever EU PvP** для Орды.
 
-**Доступные рынки** · Forever EU PvE — Альянс и Орда · Forever EU PvP — Орда
+#### Новое в Studio 0.2.50 с аддоном 0.2.40
 
-Studio учитывает игровой мир, фракцию и точный вариант предмета. Если цену пора проверить, задержите курсор на **0,6 секунды**. Предмет получит приоритет перед фоновыми обновлениями. Курсор можно увести, проверка продолжится. Перевод чата всегда в приоритете.
+- **До входа в игру.** Пока игра закрыта, Studio может заранее обновить цены на рынках, где вы уже играли. Она запоминает до восьми рынков. Если цена уже есть в снимке, вы увидите её при первом наведении.
+- **Во время игры.** Новая добыча проверяется раньше остальных вещей в сумках. Задержите курсор на полсекунды, чтобы аддон проверил цену этого предмета в первую очередь. Перевод чата всегда важнее.
+- **Для каждого персонажа.** Откройте `/wayloom` → **Аукцион** → **Мои интересы**. Здесь собраны вещи, которые вы смотрели часто или недавно. Ненужные позиции можно убрать.
+- **После поиска.** Поиск на аукционе вашей фракции может обновить сохранённый выкуп. Цена останется в подсказке после закрытия окна и после `/reload`.
 
 <details>
-<summary>Откуда берутся цены и нужен ли доступ к серверу?</summary>
+<summary>Что означают надписи рядом с ценой и откуда берутся данные?</summary>
 
-Studio скачивает общедоступные снимки с GitHub, проверяет подпись и сохраняет цены на компьютере. Игроки не отправляют цены. Если снимок недоступен или в нём нет предмета, Studio может обратиться к серверу Wayloom. Цену другой фракции или вещи с другим суффиксом аддон не подставит.
+| Строка | Значение |
+| --- | --- |
+| **Wayloom** | Цене меньше 31 минуты. |
+| **Wayloom (wait)** | Ожидаем результат проверки. Если есть сохранённая цена, она остаётся видна. |
+| **Wayloom (37 мин.)** | С момента снимка или проверки на аукционе прошло 37 минут. |
 
-При первом запуске Studio автоматически запрашивает индивидуальный доступ к серверу, даже если модуль аукциона выключен. Число мест для резервного доступа в пилоте ограничено. Скачивать снимки с GitHub могут все.
+В новом профиле аукцион включён. При обновлении ваш выбор сохраняется. Studio скачивает общедоступные снимки с GitHub и проверяет их подпись. Если данных не хватает, приложение может обратиться к серверу Wayloom. Для скачивания с GitHub не нужен ID установки. Резервный доступ Studio запрашивает автоматически при первом запуске, даже если аукцион выключен. Число мест для резервного доступа ограничено. Игроки не отправляют цены на сервер.
 
 </details>
 
 ### Обновления
 
-Studio проверяет GitHub при запуске и каждые 12 часов работы. Автообновление включено по умолчанию. Studio дожидается завершения текущих переводов, устанавливает проверенную версию и перезапускается в трее. Во время перезапуска можно продолжать играть. Перевод может ненадолго прерваться. Если запуск не удастся, установщик попробует восстановить предыдущую версию.
-
-**Аддон обновляется отдельно через CurseForge.** В настройках Studio видны версия и совместимость аддона. Там же можно отключить автообновление приложения или его запуск вместе с Windows. Пункт **«Проверить обновления»** в трее останется доступен.
+Если автообновление включено, Studio проверяет новые версии при запуске и затем каждый час. Перед установкой приложение дожидается завершения текущих переводов. При перезапуске возможна короткая пауза в переводе. **[Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) обновляется отдельно.**
 
 <details>
-<summary>Старые версии и проверка установщика</summary>
+<summary>Настройки, старые версии и проверка установщика</summary>
 
-Если у вас Studio 0.2.28 или более ранняя версия, один раз обновите приложение через меню в трее или скачайте установщик выше. Studio проверяет подпись манифеста обновления и SHA-256 установщика. У установщика нет подписи издателя Windows. В репозитории размещаются готовые выпуски приложения.
+По умолчанию Studio запускается вместе с Windows. Автозапуск, автоматическое обновление и язык интерфейса можно изменить в настройках. Проверка обновлений доступна и в меню трея. Если у вас Studio 0.2.28 или более ранняя версия, один раз обновитесь через меню в трее или скачайте установщик выше.
 
-</details>
+Studio проверяет подпись манифеста обновления и SHA-256 установщика. У установщика нет подписи издателя Windows. В этом выпуске файлы Setup с номером версии и `Wayloom-Studio-Setup.exe` идентичны.
 
-<details>
-<summary>Язык интерфейса и язык перевода</summary>
-
-Язык Studio можно выбрать в установщике или настройках приложения. Язык аддона меняется в разделе «Настройки» под списком модулей. Доступны английский, немецкий, испанский, французский, русский, бразильский португальский и упрощённый китайский. В автоматическом режиме Studio использует язык Windows, а аддон — язык WoW. Если язык не поддерживается, интерфейс откроется на английском.
-
-При первой настройке входящие сообщения переводятся на язык игры, если он поддерживается, иначе на английский. Смена языка интерфейса сохраняет выбранный язык перевода.
+У Studio и аддона семь языков интерфейса. В автоматическом режиме Studio использует язык Windows, а аддон — язык игры. Язык интерфейса и язык перевода выбираются независимо.
 
 </details>
 
 ### Конфиденциальность и правила игры
 
-По умолчанию Studio запоминает на компьютере точные переводы сообщений из поддерживаемых общих и групповых чатов. Лимит — 20 000 записей или 20 МБ. Личные сообщения, беседы Battle.net, черновики и тесты в память переводов не попадают. В настройках можно очистить память или отключить её с удалением записей. Не переводите конфиденциальные данные. [Подробнее об обработке сообщений](PRIVACY.md#русский).
+По умолчанию Studio запоминает на компьютере подходящие переводы общих и групповых чатов. Лимит — 20 000 записей или 20 МБ. Личные сообщения, беседы Battle.net, черновики и тесты в память переводов не попадают. Очистить или отключить память с удалением записей можно в настройках. Не переводите конфиденциальные данные. [Как обрабатываются данные](PRIVACY.md#русский)
 
 Wayloom считывает визуальный сигнал активного окна игры и передаёт ответ через локальные файлы шрифтов. Подтверждения от Blizzard о допустимости этого способа у нас нет. Перед использованием ознакомьтесь с [условиями игры](https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement).
-
