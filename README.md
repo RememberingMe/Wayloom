@@ -2,7 +2,7 @@
 
 # Wayloom Studio
 
-**English** · [Русский](#русский)　|　[Setup](#get-started) · [Chat](#chat-translation) · [Auction](#auction-prices) · [What’s new](https://github.com/RememberingMe/Wayloom/releases/latest)
+**English** · [Русский](#русский)　|　[Setup](#get-started) · [Chat](#chat-translation) · [Auction](#auction-prices) · [Suggestions](#player-suggestions) · [What’s new](https://github.com/RememberingMe/Wayloom/releases/latest)
 
 ## Join the group, whatever language they speak
 
@@ -10,7 +10,9 @@ Read a party message in your own language, reply in theirs and check what your l
 
 [![Download the latest Wayloom Studio for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe)
 
-[Latest Windows installer (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Get the add-on on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP and checksums](https://github.com/RememberingMe/Wayloom/releases/latest)
+[Studio 0.2.51 for Windows (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Get the add-on on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.51/Wayloom-Studio-0.2.51-Portable.zip) · [Checksums](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
+
+**New in 0.2.51** · [Share an idea in game](#player-suggestions) and see what other players are asking for. Requires Companion 0.2.41.
 
 > **In party chat**  
 > Mira　¿Necesitas ayuda con esa misión?  
@@ -25,7 +27,7 @@ Press **Shift+Enter** to preview your reply. Press **Enter** when you’re ready
 
 1. **Install Studio** and confirm your WoW Forever folder. Leave Studio running in the Windows tray.
 2. **Install [Wayloom Companion](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all)** separately through CurseForge. For a manual install, extract the `WayloomCompanion` folder into `_forever_\Interface\AddOns`.
-3. **Restart WoW.** Enable **Wayloom Companion** and **Wayloom Runtime** in AddOns. In Companion 0.2.40, review the welcome screen and confirm online translation if you want to use it. Open `/wayloom` to choose your languages.
+3. **Restart WoW.** Enable **Wayloom Companion** and **Wayloom Runtime** in AddOns. In Companion, review the welcome screen and confirm online translation if you want to use it. Open `/wayloom` to choose your languages.
 
 Use `/wl status` to check the connection. Keep WoW in the foreground for translation.
 
@@ -54,7 +56,7 @@ Online translation can send incoming messages, including whispers, and requested
 
 *Observed in two separate faction snapshots. Current listings can differ.* The pilot covers **Forever EU PvE** for both factions and **Forever EU PvP** for the Horde.
 
-### New in Studio 0.2.50 with Companion 0.2.40
+### From login to your next auction search
 
 - **Before you log in.** Leave Studio running with WoW closed. It can prepare prices for up to eight previously visited markets. If a matching price is ready, you can see it on your first hover.
 - **While you play.** New loot gets checked before the rest of your bags. Pause on an item for half a second to move a needed check to the front of the auction queue. Chat translation keeps priority.
@@ -70,9 +72,23 @@ Online translation can send incoming messages, including whispers, and requested
 | **Wayloom (wait)** | A check is pending. The saved amount stays visible when available. |
 | **Wayloom (37 minutes)** | The snapshot or in-game observation is 37 minutes old. |
 
-Auction is enabled on new profiles. Updates preserve your setting. Studio verifies public snapshots from GitHub and can ask the Wayloom server for missing data. Public downloads are available without an installation ID. Studio requests individual fallback access automatically on first launch, even with Auction off. Fallback capacity is limited. Players don’t upload prices.
+Auction is enabled on new profiles. Updates preserve your setting. Studio verifies public snapshots from GitHub and can ask the Wayloom server for missing data. Public downloads are available without an installation ID. Studio requests fallback auction access only when needed for a price check. Fallback capacity is limited. Players don’t upload prices.
 
 </details>
+
+## Player suggestions
+
+**“Could I search suggestions by title?”** Share ideas like this directly in game. Open `/wayloom` → **Suggestions** in Companion 0.2.41 with Studio 0.2.51. Browse open ideas, support one you like or see what’s already in **Completed**.
+
+| In the pilot | Cost |
+| --- | ---: |
+| Browse ideas and read updates | Free |
+| Vote for another player’s idea | 1 point |
+| Submit a suggestion for review | 2 points |
+
+Start with 2 points and regain 1 every 72 hours, up to 5. Submitted ideas and votes sync through Studio after logout or `/reload`. Once synced, changes appear at the next login or interface reload. Approved ideas are public. With online translation enabled, Studio can show published titles and descriptions in your add-on language.
+
+The pilot is read-only if several WoW accounts have Companion saves in the same game folder. [Read the release notes](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.51).
 
 ## Updates
 
@@ -99,7 +115,7 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 ## Русский
 
-[English](#wayloom-studio)　|　[Установка](#установка) · [Чат](#перевод-чата) · [Аукцион](#цены-аукциона) · [Что нового](https://github.com/RememberingMe/Wayloom/releases/latest)
+[English](#wayloom-studio)　|　[Установка](#установка) · [Чат](#перевод-чата) · [Аукцион](#цены-аукциона) · [Предложения](#предложения-игроков) · [Что нового](https://github.com/RememberingMe/Wayloom/releases/latest)
 
 ### Играйте вместе, даже если говорите на разных языках
 
@@ -107,7 +123,9 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 [![Скачать последнюю версию Wayloom Studio для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe)
 
-[Последний установщик для Windows (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [ZIP и контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest)
+[Установщик Studio 0.2.51 (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Версия без установки (ZIP)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.51/Wayloom-Studio-0.2.51-Portable.zip) · [Контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
+
+**Новое в 0.2.51** · [Предложите улучшение прямо в игре](#предложения-игроков) и узнайте, за какие идеи голосуют другие игроки. Нужен аддон 0.2.41.
 
 > **В чате группы**  
 > Mira　Need a hand with that quest?  
@@ -122,7 +140,7 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 1. **Установите Studio** и проверьте путь к папке WoW Forever. Оставьте приложение запущенным в трее Windows.
 2. **Установите [аддон Wayloom Companion](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all)** отдельно через CurseForge. При ручной установке распакуйте папку `WayloomCompanion` в `_forever_\Interface\AddOns`.
-3. **Перезапустите WoW.** Включите **Wayloom Companion** и **Wayloom Runtime** в списке аддонов. В аддоне 0.2.40 прочитайте приветствие и подтвердите онлайн-перевод, если хотите им пользоваться. Для выбора языков введите `/wayloom`.
+3. **Перезапустите WoW.** Включите **Wayloom Companion** и **Wayloom Runtime** в списке аддонов. В аддоне прочитайте приветствие и подтвердите онлайн-перевод, если хотите им пользоваться. Для выбора языков введите `/wayloom`.
 
 Проверить связь со Studio можно командой `/wl status`. Во время перевода окно WoW должно быть активным.
 
@@ -151,7 +169,7 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 *Пример из двух снимков разных фракций. Текущие цены могут отличаться.* В пилоте доступны **Forever EU PvE** для обеих фракций и **Forever EU PvP** для Орды.
 
-#### Новое в Studio 0.2.50 с аддоном 0.2.40
+#### От входа в игру до похода на аукцион
 
 - **До входа в игру.** Пока игра закрыта, Studio может заранее обновить цены на рынках, где вы уже играли. Она запоминает до восьми рынков. Если цена уже есть в снимке, вы увидите её при первом наведении.
 - **Во время игры.** Новая добыча проверяется раньше остальных вещей в сумках. Задержите курсор на полсекунды, чтобы аддон проверил цену этого предмета в первую очередь. Перевод чата всегда важнее.
@@ -167,9 +185,23 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 | **Wayloom (wait)** | Ожидаем результат проверки. Если есть сохранённая цена, она остаётся видна. |
 | **Wayloom (37 мин.)** | С момента снимка или проверки на аукционе прошло 37 минут. |
 
-В новом профиле аукцион включён. При обновлении ваш выбор сохраняется. Studio скачивает общедоступные снимки с GitHub и проверяет их подпись. Если данных не хватает, приложение может обратиться к серверу Wayloom. Для скачивания с GitHub не нужен ID установки. Резервный доступ Studio запрашивает автоматически при первом запуске, даже если аукцион выключен. Число мест для резервного доступа ограничено. Игроки не отправляют цены на сервер.
+В новом профиле аукцион включён. При обновлении ваш выбор сохраняется. Studio скачивает общедоступные снимки с GitHub и проверяет их подпись. Если данных не хватает, приложение может обратиться к серверу Wayloom. Для скачивания с GitHub не нужен ID установки. Резервный доступ к аукциону Studio запрашивает только при необходимости проверить цену. Число мест для резервного доступа ограничено. Игроки не отправляют цены на сервер.
 
 </details>
+
+### Предложения игроков
+
+**«Можно добавить поиск по названию предложения?»** Такими идеями теперь можно делиться прямо в игре. Откройте `/wayloom` → **Предложения** в аддоне 0.2.41 с запущенной Studio 0.2.51. Посмотрите открытые темы, поддержите идею другого игрока или загляните во вкладку «Выполнено».
+
+| Действие в пилоте | Стоимость |
+| --- | ---: |
+| Читать идеи и следить за их статусом | Бесплатно |
+| Поддержать чужую идею | 1 балл |
+| Отправить свою идею на модерацию | 2 балла |
+
+На старте у вас 2 балла. Каждые 72 часа восстанавливается 1 балл, максимум — 5. После выхода из игры или `/reload` Studio передаст отправленные предложения и голоса. После обмена изменения появятся при следующем входе или перезагрузке интерфейса. Одобренные идеи видны всем. Если онлайн-перевод включён, Studio может перевести заголовки и описания опубликованных тем на язык аддона.
+
+Если в одной папке WoW есть сохранения аддона нескольких аккаунтов, в пилоте можно только читать общую ленту. [Подробнее об обновлении](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.51).
 
 ### Обновления
 
