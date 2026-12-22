@@ -2,7 +2,7 @@
 
 # Wayloom Studio
 
-**English** · [Русский](#русский)　|　[Setup](#get-started) · [Chat](#chat-translation) · [Auction](#auction-prices) · [Suggestions](#player-suggestions) · [What’s new](https://github.com/RememberingMe/Wayloom/releases/latest)
+**English** · [Русский](#русский)　|　[Setup](#get-started) · [Chat](#chat-translation) · [Loot](#party-loot-rolls) · [Auction](#auction-prices) · [Suggestions](#player-suggestions) · [What’s new](https://github.com/RememberingMe/Wayloom/releases/latest)
 
 ## Join the group, whatever language they speak
 
@@ -10,9 +10,9 @@ Read a party message in your own language, reply in theirs and check what your l
 
 [![Download the latest Wayloom Studio for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe)
 
-[Studio 0.2.51 for Windows (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Get the add-on on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.51/Wayloom-Studio-0.2.51-Portable.zip) · [Checksums](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
+[Studio 0.2.52 for Windows (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Get the add-on on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.52/Wayloom-Studio-0.2.52-Portable.zip) · [Checksums](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
 
-**New in 0.2.51** · [Share an idea in game](#player-suggestions) and see what other players are asking for. Requires Companion 0.2.41.
+**[New in Studio 0.2.52](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.52)** · When a translator stops responding, Studio can retry through another service. Switch back to WoW after Alt+Tab and Studio reconnects to your game faster.
 
 > **In party chat**  
 > Mira　¿Necesitas ayuda con esa misión?  
@@ -44,7 +44,11 @@ The game glossary helps with trade chat and group searches. For example, `WTB PO
 | Right-click the book | Choose a language or restore your draft |
 | Shift+right-click the book | Open add-on settings |
 
-Online translation can send incoming messages, including whispers, and requested drafts to Google or LibreTranslate before you send a reply. [How your text is handled](PRIVACY.md#english)
+Online translation can send incoming messages, including whispers, and requested drafts to Google, Yandex or either of two LibreTranslate servers before you send a reply. [How your text is handled](PRIVACY.md#english)
+
+## Party loot rolls
+
+With **Companion 0.2.42**, turn on loot rolls in the add-on settings to follow your group’s choices, review the result and look back at roll history and statistics.
 
 ## Auction prices
 
@@ -78,7 +82,7 @@ Auction is enabled on new profiles. Updates preserve your setting. Studio verifi
 
 ## Player suggestions
 
-**“Could I search suggestions by title?”** Share ideas like this directly in game. Open `/wayloom` → **Suggestions** in Companion 0.2.41 with Studio 0.2.51. Browse open ideas, support one you like or see what’s already in **Completed**.
+**“Could I search suggestions by title?”** Share ideas like this directly in game. Open `/wayloom` → **Suggestions** in Companion 0.2.42 with Studio 0.2.52. Browse open ideas, support one you like or see what’s already in **Completed**.
 
 | In the pilot | Cost |
 | --- | ---: |
@@ -86,9 +90,9 @@ Auction is enabled on new profiles. Updates preserve your setting. Studio verifi
 | Vote for another player’s idea | 1 point |
 | Submit a suggestion for review | 2 points |
 
-Start with 2 points and regain 1 every 72 hours, up to 5. Submitted ideas and votes sync through Studio after logout or `/reload`. Once synced, changes appear at the next login or interface reload. Approved ideas are public. With online translation enabled, Studio can show published titles and descriptions in your add-on language.
+Start with 2 points and save up to 5. The board shows when your next point is due. Submitted ideas and votes sync through Studio after logout or `/reload`. Once synced, changes appear at the next login or interface reload. Approved ideas are public. With online translation enabled, Studio can show published titles and descriptions in your add-on language.
 
-The pilot is read-only if several WoW accounts have Companion saves in the same game folder. [Read the release notes](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.51).
+The pilot is read-only if several WoW accounts have Companion saves in the same game folder. [Read the release notes](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.52).
 
 ## Updates
 
@@ -97,7 +101,7 @@ Studio checks for updates at startup and every hour when automatic updates are e
 <details>
 <summary>Settings, older versions and installer verification</summary>
 
-Studio starts with Windows by default. Change startup, automatic updates or the interface language in Settings. You can also check for updates from the tray. On Studio 0.2.28 or earlier, update once from the tray or use the installer above.
+Studio starts with Windows by default. Change startup, automatic updates or the interface language in Settings. You can also check for updates from the tray. To update an older installation manually, download Wayloom-Studio-0.2.52-Setup.exe from the release assets.
 
 Studio verifies the update manifest signature and the installer’s SHA-256. The installer has no Windows publisher signature. The versioned Setup and `Wayloom-Studio-Setup.exe` in this release are identical.
 
@@ -107,6 +111,8 @@ Studio and Companion have seven interface languages. Automatic follows Windows i
 
 ## Privacy and game compatibility
 
+Studio automatically selects from all four translation services, even if you previously selected just one. A retry can send the same message to a different provider. [Translation and diagnostics](PRIVACY.md#english)
+
 Studio remembers eligible shared chat translations locally by default, up to 20,000 entries or 20 MB. Whispers, Battle.net chats, drafts and tests are excluded from this memory. Clear it or turn it off in Settings to delete saved translations. Avoid translating sensitive text. [Privacy notice](PRIVACY.md#english)
 
 Wayloom reads a visual signal from the foreground game window and uses local font files for replies. Blizzard has not confirmed that this method is permitted. Review the [game terms](https://www.blizzard.com/en-us/legal/08b946df-660a-40e4-a072-1fbde65173b1/blizzard-end-user-license-agreement) before use.
@@ -115,7 +121,7 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 ## Русский
 
-[English](#wayloom-studio)　|　[Установка](#установка) · [Чат](#перевод-чата) · [Аукцион](#цены-аукциона) · [Предложения](#предложения-игроков) · [Что нового](https://github.com/RememberingMe/Wayloom/releases/latest)
+[English](#wayloom-studio)　|　[Установка](#установка) · [Чат](#перевод-чата) · [Добыча](#розыгрыши-добычи-в-группе) · [Аукцион](#цены-аукциона) · [Предложения](#предложения-игроков) · [Что нового](https://github.com/RememberingMe/Wayloom/releases/latest)
 
 ### Играйте вместе, даже если говорите на разных языках
 
@@ -123,9 +129,9 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 [![Скачать последнюю версию Wayloom Studio для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe)
 
-[Установщик Studio 0.2.51 (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Версия без установки (ZIP)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.51/Wayloom-Studio-0.2.51-Portable.zip) · [Контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
+[Установщик Studio 0.2.52 (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Версия без установки (ZIP)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.52/Wayloom-Studio-0.2.52-Portable.zip) · [Контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
 
-**Новое в 0.2.51** · [Предложите улучшение прямо в игре](#предложения-игроков) и узнайте, за какие идеи голосуют другие игроки. Нужен аддон 0.2.41.
+**[Новое в Studio 0.2.52](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.52)** · Если переводчик не ответил, Studio может повторить запрос через другой сервис. При возвращении в WoW после Alt+Tab связь с игрой восстанавливается быстрее.
 
 > **В чате группы**  
 > Mira　Need a hand with that quest?  
@@ -157,7 +163,11 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 | ПКМ по книге | Выбрать язык или вернуть черновик |
 | Shift+ПКМ по книге | Открыть настройки аддона |
 
-Для онлайн-перевода Studio может передавать в Google или LibreTranslate входящие сообщения, включая личные. Черновик передаётся при запросе перевода, ещё до отправки в чат. [Как обрабатывается текст](PRIVACY.md#русский)
+Для онлайн-перевода Studio может передавать в Google, Яндекс или на один из двух серверов LibreTranslate входящие сообщения, включая личные. Черновик передаётся при запросе перевода, ещё до отправки в чат. [Как обрабатывается текст](PRIVACY.md#русский)
+
+### Розыгрыши добычи в группе
+
+Включите розыгрыши в настройках **аддона 0.2.42**. Вы увидите выбор участников группы и итог розыгрыша. Позже можно открыть историю и посмотреть статистику.
 
 ### Цены аукциона
 
@@ -191,7 +201,7 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 ### Предложения игроков
 
-**«Можно добавить поиск по названию предложения?»** Такими идеями теперь можно делиться прямо в игре. Откройте `/wayloom` → **Предложения** в аддоне 0.2.41 с запущенной Studio 0.2.51. Посмотрите открытые темы, поддержите идею другого игрока или загляните во вкладку «Выполнено».
+**«Можно добавить поиск по названию предложения?»** Такими идеями теперь можно делиться прямо в игре. Откройте `/wayloom` → **Предложения** в аддоне 0.2.42 с запущенной Studio 0.2.52. Посмотрите открытые темы, поддержите идею другого игрока или загляните во вкладку «Выполнено».
 
 | Действие в пилоте | Стоимость |
 | --- | ---: |
@@ -199,9 +209,9 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 | Поддержать чужую идею | 1 балл |
 | Отправить свою идею на модерацию | 2 балла |
 
-На старте у вас 2 балла. Каждые 72 часа восстанавливается 1 балл, максимум — 5. После выхода из игры или `/reload` Studio передаст отправленные предложения и голоса. После обмена изменения появятся при следующем входе или перезагрузке интерфейса. Одобренные идеи видны всем. Если онлайн-перевод включён, Studio может перевести заголовки и описания опубликованных тем на язык аддона.
+На старте у вас 2 балла, накопить можно до 5. В разделе видно, когда начислят следующий балл. После выхода из игры или `/reload` Studio передаст отправленные предложения и голоса. После обмена изменения появятся при следующем входе или перезагрузке интерфейса. Одобренные идеи видны всем. Если онлайн-перевод включён, Studio может перевести заголовки и описания опубликованных тем на язык аддона.
 
-Если в одной папке WoW есть сохранения аддона нескольких аккаунтов, в пилоте можно только читать общую ленту. [Подробнее об обновлении](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.51).
+Если в одной папке WoW есть сохранения аддона нескольких аккаунтов, в пилоте можно только читать общую ленту. [Подробнее об обновлении](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.52).
 
 ### Обновления
 
@@ -210,7 +220,7 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 <details>
 <summary>Настройки, старые версии и проверка установщика</summary>
 
-По умолчанию Studio запускается вместе с Windows. Автозапуск, автоматическое обновление и язык интерфейса можно изменить в настройках. Проверка обновлений доступна и в меню трея. Если у вас Studio 0.2.28 или более ранняя версия, один раз обновитесь через меню в трее или скачайте установщик выше.
+По умолчанию Studio запускается вместе с Windows. Автозапуск, автоматическое обновление и язык интерфейса можно изменить в настройках. Проверка обновлений доступна и в меню трея. Чтобы вручную обновить старую версию, скачайте Wayloom-Studio-0.2.52-Setup.exe из файлов выпуска.
 
 Studio проверяет подпись манифеста обновления и SHA-256 установщика. У установщика нет подписи издателя Windows. В этом выпуске файлы Setup с номером версии и `Wayloom-Studio-Setup.exe` идентичны.
 
@@ -219,6 +229,8 @@ Studio проверяет подпись манифеста обновления
 </details>
 
 ### Конфиденциальность и правила игры
+
+Studio автоматически выбирает из четырёх сервисов, даже если раньше вы выбрали только один. При повторной попытке сообщение может получить другой сервис. [Переводы и диагностика](PRIVACY.md#русский)
 
 По умолчанию Studio запоминает на компьютере подходящие переводы общих и групповых чатов. Лимит — 20 000 записей или 20 МБ. Личные сообщения, беседы Battle.net, черновики и тесты в память переводов не попадают. Очистить или отключить память с удалением записей можно в настройках. Не переводите конфиденциальные данные. [Как обрабатываются данные](PRIVACY.md#русский)
 
