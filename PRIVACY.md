@@ -1,6 +1,6 @@
 # Wayloom privacy notice
 
-**22 December 2026 · Studio 0.2.52 and Companion 0.2.42**
+**24 December 2026 · Studio 0.2.53 and Companion 0.2.44–0.2.45**
 
 ## English
 
@@ -14,9 +14,9 @@ Studio automatically considers all four endpoints for chat, drafts and published
 - Translation requests go directly to Google Translate (`translate.googleapis.com`, with text in the request URL), Yandex Translate (`translate.yandex.net`, with text in the request body) or LibreTranslate instances (`translate.cutie.dating`, `translate.fedilab.app`, with text in the request body). Retries can send the same text to more than one service. These operators can see your IP address and may retain requests under their own policies. Wayloom does not control their retention.
 - At startup, during scheduled checks and when you check for updates, Studio contacts GitHub for release metadata. The request identifies the Studio version. GitHub can see network information such as the IP address. Update checks do not require chat content.
 
-Studio requests automatic fallback access over HTTPS when needed for a price check. The Suggestions module uses its own session and may contact Wayloom to sync your board and points even if you have not submitted an idea. To authenticate, Studio sends a random installation secret and protocol version, then reuses that secret and the server-assigned installation ID to renew access. The server can use this ID to trace verified requests and revoke access. Registration does not send character names, hardware identifiers or chat. Windows protects the local credentials for your account. Diagnostic logs can contain the installation ID. Do not share your data directory.
+Studio requests automatic fallback access over HTTPS when it needs a market file. The Suggestions module uses its own session and may contact Wayloom to sync your board and points even if you have not submitted an idea. To authenticate, Studio sends a random installation secret and protocol version, then reuses that secret and the server-assigned installation ID to renew access. The server can use this ID to trace verified requests and revoke access. Registration does not send character names, hardware identifiers or chat. Windows protects the local credentials for your account. Diagnostic logs can contain the installation ID. Do not share your data directory.
 
-Studio retrieves a public signed index and compressed price snapshots from GitHub over HTTPS. It can also refresh up to eight previously visited markets while WoW is closed. GitHub can see the requested file, network address and Studio version. Public downloads use no Wayloom credential. Verified price files are cached locally. For fallback, Studio sends market identifiers, requested item keys or synchronization cursors to the Wayloom server using its installation credential. The server can see the requesting IP address.
+Studio retrieves a public signed index and compressed price snapshots from GitHub over HTTPS. It can also refresh up to eight previously visited markets while WoW is closed. GitHub can see the requested file, network address and Studio version. Public downloads use no Wayloom credential. Verified price files are cached locally. For fallback, Studio sends market identifiers, a random operation ID and, if available, the cached file digest to the Wayloom server using its installation credential. The server can see the requesting IP address.
 
 ### Suggestions in Companion 0.2.42
 
@@ -28,11 +28,17 @@ Studio caches the public board, translations, private statuses and receipts in l
 
 ### What happens locally
 
-Studio writes verified prices to Wayloom Runtime for use at login and UI reload. Companion saves auction interests separately for each character, including item variants, markets, view counts and times. Older views lose weight. Entries unused for 30 days are removed on load. Remove individual entries in **Auction → My interests**. The list stays on your PC. A fallback price request can include the specific item key as described above.
+Studio writes verified prices to Wayloom Runtime for use at login and UI reload. Companion saves auction interests separately for each character, including item variants, markets, view counts and times. Older views lose weight. Entries unused for 30 days are removed on load. Remove individual entries in **Auction → My interests**. The list stays on your PC. Studio 0.2.53 looks up individual items locally. Earlier versions may send individual item keys.
+
+### WIM chat history
+
+If you use WIM and it saves an incoming whisper, Wayloom Companion may add the translation below the original message in the same local WIM history entry. Anyone who can view or export that history may also see the translation. WIM controls retention and deletion. Hiding the preview leaves saved entries in place.
+
+Companion keeps no separate conversation archive and adds no unsent drafts to WIM history. Saving a translation in WIM makes no additional network request. Online translation itself may still send the message to a translation provider.
 
 Studio reads a strip up to 640 pixels wide and one pixel high at the top of the active game window to decode signals from Companion. It returns translation data through locally generated font files in the add-on directory. Translation providers receive text, not screen images. The game and Studio must be running for this exchange.
 
-**Local translation memory is on by default.** Studio 0.2.52 with Companion 0.2.42 saves eligible successful translations of incoming shared chat (including group, guild, officer and community channels). Saved data includes the translated text, source language and a hash of the full request and target language. The translation itself can contain personal information. Whispers, Battle.net conversations, outgoing drafts, tests and unclassified requests do not use this memory. This does not exclude these messages from online translation.
+**Local translation memory is on by default.** Studio 0.2.53 with Companion 0.2.42 saves eligible successful translations of incoming shared chat (including group, guild, officer and community channels). Saved data includes the translated text, source language and a hash of the full request and target language. The translation itself can contain personal information. Whispers, Battle.net conversations, outgoing drafts, tests and unclassified requests do not use this memory. This does not exclude these messages from online translation.
 
 Memory is shared across characters using this Studio profile. Windows protects the file for the current user. If protection is unavailable, new translations stay in RAM only. The least recently used entries are removed at 20,000 entries or 20 MB. Entries have no fixed expiry. Clear memory or disable it in Studio Settings to remove saved records. Use Translator → Chat channels in Companion to stop future translation of selected channels. This does not erase existing entries.
 
@@ -56,9 +62,9 @@ Use `/wayloom` to disable the Translator module, or pause or exit Studio to stop
 - Запросы идут напрямую в Google Translate (`translate.googleapis.com`, текст в адресе запроса), Яндекс Переводчик (`translate.yandex.net`, текст в теле запроса) или на серверы LibreTranslate (`translate.cutie.dating`, `translate.fedilab.app`, текст в теле запроса). При повторных попытках один текст может попасть к нескольким провайдерам. Они видят IP-адрес и могут сохранять запросы по собственным правилам. Wayloom не контролирует сроки их хранения.
 - При запуске, плановой и ручной проверке обновлений Studio запрашивает сведения о выпуске на GitHub. Запрос содержит версию Studio. GitHub видит сетевые данные, включая IP-адрес. Для проверки обновлений текст чата не требуется.
 
-Studio запрашивает резервный доступ к аукциону по HTTPS, когда он нужен для проверки цены. Раздел «Предложения» использует отдельное подключение к серверу Wayloom. Для обновления баланса и личных статусов он может обращаться к серверу, даже если вы не отправляли идей. Для авторизации Studio передаёт случайный секрет установки и версию протокола. При продлении доступа Studio использует тот же секрет и выданный сервером ID установки. По этому ID сервер может находить проверенные запросы и отзывать доступ. Регистрация не передаёт имена персонажей, идентификаторы оборудования или чат. Windows защищает локальные ключи в профиле пользователя. ID установки может содержаться в диагностическом журнале. Не передавайте другим людям папку данных.
+Studio запрашивает резервный доступ к аукциону по HTTPS, когда он нужен для получения базы рынка. Раздел «Предложения» использует отдельное подключение к серверу Wayloom. Для обновления баланса и личных статусов он может обращаться к серверу, даже если вы не отправляли идей. Для авторизации Studio передаёт случайный секрет установки и версию протокола. При продлении доступа Studio использует тот же секрет и выданный сервером ID установки. По этому ID сервер может находить проверенные запросы и отзывать доступ. Регистрация не передаёт имена персонажей, идентификаторы оборудования или чат. Windows защищает локальные ключи в профиле пользователя. ID установки может содержаться в диагностическом журнале. Не передавайте другим людям папку данных.
 
-Studio скачивает с GitHub по HTTPS публичный подписанный индекс и сжатые снимки цен. Пока игра закрыта, приложение может обновлять снимки ранее посещённых рынков (до восьми). GitHub видит запрошенный файл, сетевой адрес и версию Studio. Публичные файлы скачиваются без учётных данных Wayloom. Проверенные цены сохраняются на компьютере. Для резервного чтения Studio передаёт серверу Wayloom сведения о рынке, ключи предметов или курсоры синхронизации с индивидуальными учётными данными установки. Сервер видит IP-адрес подключения.
+Studio скачивает с GitHub по HTTPS публичный подписанный индекс и сжатые снимки цен. Пока игра закрыта, приложение может обновлять снимки ранее посещённых рынков (до восьми). GitHub видит запрошенный файл, сетевой адрес и версию Studio. Публичные файлы скачиваются без учётных данных Wayloom. Проверенные цены сохраняются на компьютере. Для резервного чтения Studio передаёт серверу Wayloom сведения о рынке, случайный номер операции и, если доступна, контрольную сумму сохранённой базы с индивидуальными учётными данными установки. Сервер видит IP-адрес подключения.
 
 ### Предложения в аддоне 0.2.42
 
@@ -70,11 +76,17 @@ Studio сохраняет общую ленту, переводы, личные 
 
 ### Что происходит на компьютере
 
-Studio сохраняет проверенные цены в Wayloom Runtime для загрузки при входе и перезагрузке интерфейса. Аддон хранит историю интересов отдельно для каждого персонажа. В неё входят варианты предметов, рынки, число и время просмотров. Влияние давних просмотров уменьшается. При загрузке удаляются записи, которыми не пользовались 30 дней. Отдельные позиции можно удалить в разделе «Аукцион → Мои интересы». Список остаётся на компьютере. В описанном выше резервном запросе цены может передаваться ключ конкретного предмета.
+Studio сохраняет проверенные цены в Wayloom Runtime для загрузки при входе и перезагрузке интерфейса. Аддон хранит историю интересов отдельно для каждого персонажа. В неё входят варианты предметов, рынки, число и время просмотров. Влияние давних просмотров уменьшается. При загрузке удаляются записи, которыми не пользовались 30 дней. Отдельные позиции можно удалить в разделе «Аукцион → Мои интересы». Список остаётся на компьютере. Studio 0.2.53 ищет цены отдельных предметов локально. Более ранние версии могли передавать ключи предметов.
+
+### История переписки WIM
+
+Если WIM сохраняет входящее личное сообщение, Wayloom Companion может добавить перевод под оригиналом в ту же локальную запись. Перевод будет виден при просмотре и экспорте истории WIM. Срок хранения и удаление записей настраиваются в WIM. Отключение предварительного просмотра сохраняет уже записанную историю.
+
+Companion не создаёт отдельный архив переписки и не добавляет в историю WIM неотправленные черновики. Запись готового перевода в WIM не требует дополнительных сетевых запросов. При самом онлайн-переводе текст сообщения может передаваться сервису перевода.
 
 Studio считывает полосу высотой в один пиксель и шириной до 640 пикселей вверху активного окна игры, чтобы распознать сигналы Companion. Обратно данные перевода передаются через локально создаваемые файлы шрифтов в папке аддона. Провайдеры перевода получают текст без снимков экрана. Для обмена должны работать игра и Studio.
 
-**Локальная память переводов включена по умолчанию.** Studio 0.2.52 с Companion 0.2.42 запоминает подходящие успешные переводы входящих сообщений из общих и групповых чатов, включая гильдию, офицерский чат и сообщества. Сохраняются перевод, исходный язык и хеш полного запроса с языком перевода. Сам перевод может содержать личные данные. Личные сообщения, беседы Battle.net, исходящие черновики, тесты и запросы неизвестного типа не используют эту память. При этом они могут передаваться внешним сервисам для перевода.
+**Локальная память переводов включена по умолчанию.** Studio 0.2.53 с Companion 0.2.42 запоминает подходящие успешные переводы входящих сообщений из общих и групповых чатов, включая гильдию, офицерский чат и сообщества. Сохраняются перевод, исходный язык и хеш полного запроса с языком перевода. Сам перевод может содержать личные данные. Личные сообщения, беседы Battle.net, исходящие черновики, тесты и запросы неизвестного типа не используют эту память. При этом они могут передаваться внешним сервисам для перевода.
 
 Память общая для персонажей одного профиля Studio. Windows шифрует файл для текущего пользователя. Если шифрование недоступно, новые записи остаются только в оперативной памяти. При достижении 20 000 записей или 20 МБ удаляются те, которыми дольше всего не пользовались. Фиксированного срока хранения нет. Очистить память или отключить её с удалением записей можно в настройках Studio. В аддоне «Переводчик → Каналы чата» можно отключить перевод выбранных каналов. Это не удаляет ранее сохранённые записи.
 
