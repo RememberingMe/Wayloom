@@ -10,9 +10,9 @@ Read a party message in your own language, reply in theirs and check what your l
 
 [![Download the latest Wayloom Studio for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe)
 
-[Studio 0.2.55 for Windows (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Get the add-on on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.55/Wayloom-Studio-0.2.55-Portable.zip) · [Checksums](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
+[Studio 0.2.56 for Windows (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Get the add-on on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.56/Wayloom-Studio-0.2.56-Portable.zip) · [Checksums](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
 
-**[New in Studio 0.2.55](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.55)** · Studio reuses current auction prices and checks empty suggestion lists less often. With Companion 0.2.47, see which of your listed channels are live without reloading WoW.
+**[New in Studio 0.2.56](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.56)** · Spot a translation error? With Companion 0.2.48, click **[?]** in chat to review the original and the translation before sending a report. Studio also pauses automatic saves if it can’t read your settings.
 
 > **In party chat**  
 > Mira　¿Necesitas ayuda con esa misión?  
@@ -28,6 +28,8 @@ Press **Shift+Enter** to preview your reply. Press **Enter** when you’re ready
 1. **Install Studio** and confirm your WoW Forever folder. Leave Studio running in the Windows tray.
 2. **Install [Wayloom Companion](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all)** separately through CurseForge. For a manual install, extract the `WayloomCompanion` folder into `_forever_\Interface\AddOns`.
 3. **Restart WoW.** Enable **Wayloom Companion** and **Wayloom Runtime** in AddOns. In Companion, review the welcome screen and confirm online translation if you want to use it. Open `/wayloom` to choose your languages.
+
+**The first time you run Companion 0.2.48**, the add-on turns on Translator, Game Glossary, Quick Replies, Auction and Loot Rolls, even if you previously disabled them. It also hides the default Blizzard roll windows. Open `/wayloom` to review these settings. The add-on remembers your changes and keeps your previous online translation consent choice.
 
 Use `/wl status` to check the connection. Keep WoW in the foreground for translation.
 
@@ -48,7 +50,7 @@ Online translation can send incoming messages, including whispers, and requested
 
 ## Party loot rolls
 
-Turn on loot rolls in the **Companion** settings to follow your group’s choices, review the result and look back at roll history and statistics.
+Follow your group’s choices and review the result in **Companion**. You can also check roll history and statistics.
 
 ## Auction prices
 
@@ -76,13 +78,13 @@ Turn on loot rolls in the **Companion** settings to follow your group’s choice
 | **Wayloom (wait)** | A check is pending. The saved amount stays visible when available. |
 | **Wayloom (37 minutes)** | The snapshot or in-game observation is 37 minutes old. |
 
-Auction is enabled on new profiles. Updates preserve your setting. Studio verifies price files from GitHub. If GitHub is unavailable, Studio can download the active market from Wayloom. A slot lasts up to two minutes and is released after download. Some items or variants may have no recorded buyout.
+Studio verifies price files from GitHub. If GitHub is unavailable, Studio can download the active market from Wayloom. A slot lasts up to two minutes and is released after download. Some items or variants may have no recorded buyout.
 
 </details>
 
 ## Player suggestions
 
-**“Could I search suggestions by title?”** Share ideas like this directly in game. Open `/wayloom` → **Suggestions** in Companion with Studio 0.2.55 running. Browse open ideas, support one you like or see what’s already in **Completed**.
+**“Could I search suggestions by title?”** Share ideas like this directly in game. Open `/wayloom` → **Suggestions** in Companion with Studio 0.2.56 running. Browse open ideas, support one you like or see the **Archive**.
 
 | In the pilot | Cost |
 | --- | ---: |
@@ -90,9 +92,9 @@ Auction is enabled on new profiles. Updates preserve your setting. Studio verifi
 | Vote for another player’s idea | 1 point |
 | Submit a suggestion for review | 2 points |
 
-Start with 2 points and save up to 5. The board shows when your next point is due. Submitted ideas and votes sync through Studio after logout or `/reload`. Once synced, changes appear at the next login or interface reload. Approved ideas are public. With online translation enabled, Studio can show published titles and descriptions in your add-on language.
+Start with 2 points and save up to 5. The board shows when your next point is due. Submitted ideas and votes sync through Studio after logout or `/reload`. Once synced, changes appear at the next login or interface reload. Approved ideas are public. With online translation enabled, Studio can show published titles, descriptions and public developer replies in your add-on language.
 
-The pilot is read-only if several WoW accounts have Companion saves in the same game folder. [Read the release notes](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.55).
+The pilot is read-only if several WoW accounts have Companion saves in the same game folder. [Read the release notes](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.56).
 
 ## Updates
 
@@ -129,9 +131,9 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 [![Скачать последнюю версию Wayloom Studio для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe)
 
-[Установщик Studio 0.2.55 (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Версия без установки (ZIP)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.55/Wayloom-Studio-0.2.55-Portable.zip) · [Контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
+[Установщик Studio 0.2.56 (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Версия без установки (ZIP)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.56/Wayloom-Studio-0.2.56-Portable.zip) · [Контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
 
-**[Новое в Studio 0.2.55](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.55)** · Studio использует сохранённые цены, пока они актуальны, и реже проверяет пустой список предложений. С аддоном 0.2.47 можно увидеть, кто из знакомых стримеров в эфире, без перезагрузки интерфейса.
+**[Новое в Studio 0.2.56](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.56)** · Заметили ошибку перевода? В аддоне 0.2.48 нажмите **[?]** в чате, чтобы сверить перевод с оригиналом и решить, отправлять ли обращение. Если Studio не удаётся прочитать настройки, она приостановит автосохранение.
 
 > **В чате группы**  
 > Mira　Need a hand with that quest?  
@@ -147,6 +149,8 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 1. **Установите Studio** и проверьте путь к папке WoW Forever. Оставьте приложение запущенным в трее Windows.
 2. **Установите [аддон Wayloom Companion](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all)** отдельно через CurseForge. При ручной установке распакуйте папку `WayloomCompanion` в `_forever_\Interface\AddOns`.
 3. **Перезапустите WoW.** Включите **Wayloom Companion** и **Wayloom Runtime** в списке аддонов. В аддоне прочитайте приветствие и подтвердите онлайн-перевод, если хотите им пользоваться. Для выбора языков введите `/wayloom`.
+
+**При первом запуске Companion 0.2.48** аддон включит переводчик, игровой словарь, быстрые ответы, аукцион и розыгрыш добычи, даже если вы их отключали. Он также скроет стандартное окно розыгрыша Blizzard. Откройте `/wayloom`, чтобы выбрать нужные функции. Аддон запомнит изменения. Ваше решение о согласии на онлайн-перевод сохранится.
 
 Проверить связь со Studio можно командой `/wl status`. Во время перевода окно WoW должно быть активным.
 
@@ -167,7 +171,7 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 ### Розыгрыши добычи в группе
 
-Включите розыгрыши в настройках **аддона**. Вы увидите выбор участников группы и итог розыгрыша. Позже можно открыть историю и посмотреть статистику.
+**Аддон** показывает выбор участников группы и итог розыгрыша. Позже можно открыть историю и посмотреть статистику.
 
 ### Цены аукциона
 
@@ -195,13 +199,13 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 | **Wayloom (wait)** | Ожидаем результат проверки. Если есть сохранённая цена, она остаётся видна. |
 | **Wayloom (37 мин.)** | С момента снимка или проверки на аукционе прошло 37 минут. |
 
-В новом профиле аукцион включён. При обновлении ваш выбор сохраняется. Studio проверяет подпись базы цен с GitHub. Если GitHub недоступен, Studio может скачать базу активного рынка с сервера Wayloom. Место выдаётся на срок до двух минут и освобождается после загрузки. Для некоторых предметов или вариантов цена выкупа может отсутствовать.
+Studio проверяет подпись базы цен с GitHub. Если GitHub недоступен, Studio может скачать базу активного рынка с сервера Wayloom. Место выдаётся на срок до двух минут и освобождается после загрузки. Для некоторых предметов или вариантов цена выкупа может отсутствовать.
 
 </details>
 
 ### Предложения игроков
 
-**«Можно добавить поиск по названию предложения?»** Такими идеями теперь можно делиться прямо в игре. Откройте `/wayloom` → **Предложения** в аддоне с запущенной Studio 0.2.55. Посмотрите открытые темы, поддержите идею другого игрока или загляните во вкладку «Выполнено».
+**«Можно добавить поиск по названию предложения?»** Такими идеями теперь можно делиться прямо в игре. Откройте `/wayloom` → **Предложения** в аддоне с запущенной Studio 0.2.56. Посмотрите открытые темы, поддержите идею другого игрока или загляните во вкладку «Архив».
 
 | Действие в пилоте | Стоимость |
 | --- | ---: |
@@ -209,9 +213,9 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 | Поддержать чужую идею | 1 балл |
 | Отправить свою идею на модерацию | 2 балла |
 
-На старте у вас 2 балла, накопить можно до 5. В разделе видно, когда начислят следующий балл. После выхода из игры или `/reload` Studio передаст отправленные предложения и голоса. После обмена изменения появятся при следующем входе или перезагрузке интерфейса. Одобренные идеи видны всем. Если онлайн-перевод включён, Studio может перевести заголовки и описания опубликованных тем на язык аддона.
+На старте у вас 2 балла, накопить можно до 5. В разделе видно, когда начислят следующий балл. После выхода из игры или `/reload` Studio передаст отправленные предложения и голоса. После обмена изменения появятся при следующем входе или перезагрузке интерфейса. Одобренные идеи видны всем. Если онлайн-перевод включён, Studio может перевести заголовки, описания опубликованных тем и публичные ответы разработчика на язык аддона.
 
-Если в одной папке WoW есть сохранения аддона нескольких аккаунтов, в пилоте можно только читать общую ленту. [Подробнее об обновлении](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.55).
+Если в одной папке WoW есть сохранения аддона нескольких аккаунтов, в пилоте можно только читать общую ленту. [Подробнее об обновлении](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.56).
 
 ### Обновления
 
