@@ -1,12 +1,14 @@
 # Wayloom privacy notice
 
-**27 December 2026 · Studio 0.2.55 and Companion 0.2.45–0.2.47**
+**29 December 2026 · Studio 0.2.56 and Companion 0.2.45–0.2.48**
 
 ## English
 
-**Translation can use online services.** Local glossary matches and translation memory hits are handled without a provider request. Companion 0.2.45–0.2.47 asks for consent before sending chat or drafts for online translation. This choice is saved in the WoW account settings for the add-on. Older add-on versions may send requests without this prompt. After consent, while Studio is connected and the Translator module is enabled, eligible incoming messages can be translated automatically, including whispers and guild chat. An outgoing draft is processed when you request translation, even if you never send it in game. Test phrases are processed too. Do not translate passwords, personal details or confidential conversations.
+**Translation can use online services.** Local glossary matches and translation memory hits are handled without a provider request. Companion 0.2.45–0.2.48 asks for consent before sending chat or drafts for online translation. This choice is saved in the WoW account settings for the add-on. Older add-on versions may send requests without this prompt. After consent, while Studio is connected and the Translator module is enabled, eligible incoming messages can be translated automatically, including whispers and guild chat. An outgoing draft is processed when you request translation, even if you never send it in game. Test phrases are processed too. Do not translate passwords, personal details or confidential conversations.
 
 Studio automatically considers all four endpoints for chat, drafts and published suggestions, including developer replies. Earlier per-service choices no longer apply. Studio periodically sends a fixed test phrase to those services while the game is running, including when minimized. The optional loot module reads available party equipment, talents and skills and keeps recent results in local add-on saves. The support report is created locally on request. Review it before sharing. Studio does not send it automatically.
+
+**On first use of Companion 0.2.48**, Translator, Game Glossary, Quick Replies, Auction and Loot Rolls switch on once, even if you previously turned them off. Review them in `/wayloom`. Your choices from then on are saved. Online translation still requires your consent. Your previous consent choice carries over.
 
 ### What leaves the computer
 
@@ -18,11 +20,21 @@ Studio requests automatic fallback access over HTTPS when it needs a market file
 
 Studio retrieves a public signed index and compressed price snapshots from GitHub over HTTPS. It can also refresh up to eight previously visited markets while WoW is closed. GitHub can see the requested file, network address and Studio version. Public downloads use no Wayloom credential. Verified price files are cached locally. For fallback, Studio sends market identifiers, a random operation ID and, if available, the cached file digest to the Wayloom server using its installation credential. The server can see the requesting IP address.
 
-With Companion 0.2.47, Studio periodically downloads a signed list of public channels and their live status from GitHub. This request does not include your chat or quick replies.
+With Companion 0.2.48, Studio periodically downloads a signed list of public channels and their live status from GitHub. This request does not include your chat or quick replies.
 
 Studio reports the outcome of a fallback price download as part of the existing completion request. For price downloads and suggestions, Wayloom records service diagnostics such as the Studio version, market, response status and repeat requests. This diagnostic dataset uses temporary identifiers and excludes message text, suggestion text, raw installation IDs, IP addresses and tokens. Detailed diagnostic events are kept for 48 hours and aggregate counts for seven days.
 
-### Suggestions in Companion 0.2.45–0.2.47
+### Optional translation reports in Companion 0.2.48
+
+Click **[?]** beside an incoming translation to review the original and the translation. Closing the window cancels the report. Only **Send** adds the pair to a local queue for improving translations. Check both texts for personal information, including names. Hiding **[?]** in Translator settings leaves confirmed reports in the queue.
+
+Companion holds up to 128 recent pairs in memory for up to 10 minutes. WoW saves up to eight confirmed reports in its add-on settings on logout, character change or `/reload`. Studio 0.2.56 can then send each report over HTTPS to Wayloom in a separate authenticated session. The request includes the two texts, target language, report and installation IDs, and confirmation of consent. It omits separate sender, recipient and chat channel fields. The server can see the connection IP address.
+
+Studio allows up to three delivery attempts. Pending reports expire after 48 hours when next checked. Studio’s delivery log and receipts contain no message text. Companion removes completed reports when it next loads the receipt. WoW updates its files on the next save. Local saves and their backups may still contain unencrypted text.
+
+The project owner and development agents acting on the owner’s instructions may review reports. The retention period is 30 days with daily cleanup. Reports are excluded from GitHub backups.
+
+### Suggestions in Companion 0.2.45–0.2.48
 
 Studio retrieves approved and completed ideas from GitHub. With online translation enabled, published titles, descriptions and public developer replies may be sent to the translation services listed above in order to display them in your add-on language. This excludes private suggestion drafts and personal moderation replies.
 
@@ -32,7 +44,7 @@ Studio caches the public board, translations, private statuses and receipts in l
 
 Studio stores the next sync time and retry counters locally. This file contains no suggestion text, account identifiers or tokens.
 
-### Quick replies in Companion 0.2.47
+### Quick replies in Companion 0.2.48
 
 Companion saves your phrases, labels, icons, key binding and translations in your WoW account settings. With online translation consent and automatic translation enabled, a saved phrase can be sent for translation before you use it. To keep a phrase in its original language, mark it for use without translation. By default, releasing the shortcut over an available reply sends it to party chat. You can switch to inserting a draft that you send with Enter.
 
@@ -40,19 +52,21 @@ Companion saves your phrases, labels, icons, key binding and translations in you
 
 Studio writes verified prices to Wayloom Runtime for use at login and UI reload. Companion saves auction interests separately for each character, including item variants, markets, view counts and times. Older views lose weight. Entries unused for 30 days are removed on load. Remove individual entries in **Auction → My interests**. The list stays on your PC. Since version 0.2.53, Studio looks up individual items locally. Earlier versions may send individual item keys.
 
-### WIM chat history
+### WIM and Whisper Messenger history
+
+With Companion 0.2.48, a translation can also appear in the corresponding local Whisper Messenger history entry. Check the history settings in that add-on before sharing conversations.
 
 If you use WIM and it saves an incoming whisper, Wayloom Companion may add the translation below the original message in the same local WIM history entry. Anyone who can view or export that history may also see the translation. WIM controls retention and deletion. Hiding the preview leaves saved entries in place.
 
 Companion keeps no separate conversation archive and adds no unsent drafts to WIM history. Saving a translation in WIM makes no additional network request. Online translation itself may still send the message to a translation provider.
 
-Studio reads a strip up to 640 pixels wide and one pixel high at the top of the active game window to decode signals from Companion. It returns translation data through locally generated font files in the add-on directory. Translation providers receive text, not screen images. The game and Studio must be running for this exchange.
+Studio reads a strip up to 640 pixels wide and one pixel high at the top of the active game window to decode signals from Companion. It returns translation data through locally generated font files in the add-on directory. Studio sends text to translation providers without sending screen images. The game and Studio must be running for this exchange.
 
-**Local translation memory is on by default.** Studio 0.2.55 with Companion 0.2.45–0.2.47 saves eligible successful translations of incoming shared chat (including group, guild, officer and community channels). Saved data includes the translated text, source language and a hash of the full request and target language. The translation itself can contain personal information. Whispers, Battle.net conversations, outgoing drafts, tests and unclassified requests do not use this memory. This does not exclude these messages from online translation.
+**Local translation memory is on by default.** Studio 0.2.56 with Companion 0.2.45–0.2.48 saves eligible successful translations of incoming shared chat (including group, guild, officer and community channels). Saved data includes the translated text, source language and a hash of the full request and target language. The translation itself can contain personal information. Whispers, Battle.net conversations, outgoing drafts, tests and unclassified requests do not use this memory. This does not exclude these messages from online translation.
 
 Memory is shared across characters using this Studio profile. Windows protects the file for the current user. If protection is unavailable, new translations stay in RAM only. The least recently used entries are removed at 20,000 entries or 20 MB. Entries have no fixed expiry. Clear memory or disable it in Studio Settings to remove saved records. Use Translator → Chat channels in Companion to stop future translation of selected channels. This does not erase existing entries.
 
-Text can exist in memory, chat, drafts and temporary font data. The game's own logs are separate. Studio stores preferences and a local diagnostic log of up to 1,000 lines. It can include folder paths, versions, timing, languages, message sizes and error codes. Companion retains up to 80 diagnostic entries in WoW SavedVariables and filters entries older than seven days at initialization. Diagnostic logs are not automatically sent to the developer.
+Text can exist in memory, chat, drafts and temporary font data. The game's own logs are separate. Studio stores preferences and a local diagnostic log of up to 1,000 lines. It can include folder paths, versions, timing, languages, message sizes and error codes. Companion retains up to 80 diagnostic entries in WoW SavedVariables and filters entries older than seven days at initialization. Quick Replies keeps a separate local log of up to 160 activity entries and 40 errors. Diagnostic logs are not automatically sent to the developer.
 
 ### Your controls
 
@@ -62,9 +76,11 @@ Use `/wayloom` to disable the Translator module, or pause or exit Studio to stop
 
 ## Русский
 
-**Для перевода могут использоваться внешние сервисы.** При локальном совпадении со словарём или памятью переводов запрос к провайдеру не нужен. Аддон 0.2.45–0.2.47 запрашивает согласие перед передачей чата или черновиков на онлайн-перевод и сохраняет его в настройках аддона для аккаунта WoW. Более ранние версии аддона могут отправлять запросы без этого окна. После подтверждения, если Studio подключена и модуль переводчика включён, подходящие входящие сообщения могут переводиться автоматически, в том числе личные и гильдейские. Исходящий черновик обрабатывается по запросу перевода, даже если вы потом не отправите его в игру. Это относится и к тестовым фразам. Не переводите пароли, личные данные и конфиденциальные разговоры.
+**Для перевода могут использоваться внешние сервисы.** При локальном совпадении со словарём или памятью переводов запрос к провайдеру не нужен. Аддон 0.2.45–0.2.48 запрашивает согласие перед передачей чата или черновиков на онлайн-перевод и сохраняет его в настройках аддона для аккаунта WoW. Более ранние версии аддона могут отправлять запросы без этого окна. После подтверждения, если Studio подключена и модуль переводчика включён, подходящие входящие сообщения могут переводиться автоматически, в том числе личные и гильдейские. Исходящий черновик обрабатывается по запросу перевода, даже если вы потом не отправите его в игру. Это относится и к тестовым фразам. Не переводите пароли, личные данные и конфиденциальные разговоры.
 
 Для чата, черновиков и опубликованных предложений с ответами разработчика Studio автоматически выбирает один из четырёх источников. Старые ограничения выбора сервисов больше не применяются. Studio периодически отправляет им вымышленную тестовую фразу, пока игра запущена, в том числе при свёрнутом окне. Модуль розыгрышей по желанию игрока получает доступные данные об экипировке, талантах и профессиях группы и хранит последние результаты в локальных сохранениях аддона. Studio формирует файл диагностики на компьютере по запросу. Перед отправкой его можно просмотреть. Автоматической отправки файла нет.
+
+**При первом запуске аддона 0.2.48** один раз включаются переводчик, игровой словарь, быстрые ответы, аукцион и розыгрыш добычи, даже если вы отключали их раньше. Откройте `/wayloom` и оставьте нужные функции. Аддон запомнит ваш выбор. Для онлайн-перевода по-прежнему требуется согласие. Прежнее решение о согласии сохраняется.
 
 ### Что передаётся с компьютера
 
@@ -76,11 +92,21 @@ Studio запрашивает резервный доступ к аукцион�
 
 Studio скачивает с GitHub по HTTPS публичный подписанный индекс и сжатые снимки цен. Пока игра закрыта, приложение может обновлять снимки ранее посещённых рынков (до восьми). GitHub видит запрошенный файл, сетевой адрес и версию Studio. Публичные файлы скачиваются без учётных данных Wayloom. Проверенные цены сохраняются на компьютере. Для резервного чтения Studio передаёт серверу Wayloom сведения о рынке, случайный номер операции и, если доступна, контрольную сумму сохранённой базы с индивидуальными учётными данными установки. Сервер видит IP-адрес подключения.
 
-С аддоном 0.2.47 Studio периодически загружает с GitHub подписанный список публичных каналов и статусы эфиров. В этот запрос не входят сообщения чата и быстрые ответы.
+С аддоном 0.2.48 Studio периодически загружает с GitHub подписанный список публичных каналов и статусы эфиров. В этот запрос не входят сообщения чата и быстрые ответы.
 
 Studio сообщает результат резервной загрузки цен в запросе завершения операции. Для загрузок цен и предложений Wayloom ведёт техническую статистику, включая версию Studio, рынок, статус ответа и повторные запросы. В этой статистике используются временные метки установок. Тексты сообщений и предложений, исходные ID установок, IP-адреса и токены в неё не попадают. Подробные события хранятся 48 часов, сводные показатели — семь суток.
 
-### Предложения в аддоне 0.2.45–0.2.47
+### Сообщения об ошибках перевода в аддоне 0.2.48
+
+Нажмите **[?]** у входящего перевода, чтобы проверить оригинал и перевод. Крестик закрывает окно без отправки. Только кнопка **«Отправить»** добавляет оба текста в очередь для улучшения переводов. Проверьте, нет ли в них имён и других личных данных. Если скрыть **[?]** в настройках переводчика, уже подтверждённые обращения останутся в очереди.
+
+Аддон держит в оперативной памяти до 128 последних пар до 10 минут. При выходе, смене персонажа или `/reload` WoW записывает до восьми подтверждённых обращений в настройки аддона. После этого Studio 0.2.56 может передать их на сервер Wayloom по HTTPS в отдельной сессии с авторизацией. Запрос содержит оба текста, язык перевода, идентификаторы обращения и установки, отметку согласия. Имя отправителя, получатель и канал отдельными полями не передаются. Сервер видит IP-адрес подключения.
+
+Studio делает до трёх попыток доставки. Через 48 часов при очередной проверке срок ожидания истекает. Журнал доставки Studio и квитанции не содержат текстов сообщений. При следующей загрузке квитанции аддон убирает обработанные обращения. WoW обновляет файлы при следующем сохранении. В локальных сохранениях и их резервных копиях могут оставаться незашифрованные тексты.
+
+Читать обращения могут владелец проекта и по его поручению агенты разработки. Срок хранения на сервере составляет 30 дней, очистка выполняется ежедневно. В резервные копии на GitHub обращения не входят.
+
+### Предложения в аддоне 0.2.45–0.2.48
 
 Studio получает одобренные и выполненные темы с GitHub. Если разрешён онлайн-перевод, заголовки, описания опубликованных тем и публичные ответы разработчика могут передаваться указанным выше сервисам для перевода на язык интерфейса аддона. Черновики предложений и личные ответы модераторов на перевод не передаются.
 
@@ -90,7 +116,7 @@ Studio сохраняет общую ленту, переводы, личные 
 
 Studio хранит время следующей попытки синхронизации и счётчики повторов на компьютере. В этом файле нет текста предложений, идентификаторов аккаунтов и токенов.
 
-### Быстрые ответы в аддоне 0.2.47
+### Быстрые ответы в аддоне 0.2.48
 
 Аддон сохраняет фразы, подписи, значки, комбинацию клавиш и переводы в настройках учётной записи WoW. Если вы разрешили онлайн-перевод и включили автоперевод, сохранённая фраза может уйти на перевод ещё до её использования. Для отдельной фразы можно выбрать использование без перевода. По умолчанию при отпускании клавиш над доступным ответом аддон отправляет его в чат группы. В настройках можно выбрать подстановку черновика с отправкой по Enter.
 
@@ -98,7 +124,9 @@ Studio хранит время следующей попытки синхрон�
 
 Studio сохраняет проверенные цены в Wayloom Runtime для загрузки при входе и перезагрузке интерфейса. Аддон хранит историю интересов отдельно для каждого персонажа. В неё входят варианты предметов, рынки, число и время просмотров. Влияние давних просмотров уменьшается. При загрузке удаляются записи, которыми не пользовались 30 дней. Отдельные позиции можно удалить в разделе «Аукцион → Мои интересы». Список остаётся на компьютере. Начиная с версии 0.2.53 Studio ищет цены отдельных предметов локально. Более ранние версии могли передавать ключи предметов.
 
-### История переписки WIM
+### История переписки в WIM и Whisper Messenger
+
+В версии 0.2.48 перевод также может появиться в соответствующей записи локальной истории Whisper Messenger. Перед передачей переписки проверьте настройки истории этого аддона.
 
 Если WIM сохраняет входящее личное сообщение, Wayloom Companion может добавить перевод под оригиналом в ту же локальную запись. Перевод будет виден при просмотре и экспорте истории WIM. Срок хранения и удаление записей настраиваются в WIM. Отключение предварительного просмотра сохраняет уже записанную историю.
 
@@ -106,11 +134,11 @@ Companion не создаёт отдельный архив переписки �
 
 Studio считывает полосу высотой в один пиксель и шириной до 640 пикселей вверху активного окна игры, чтобы распознать сигналы Companion. Обратно данные перевода передаются через локально создаваемые файлы шрифтов в папке аддона. Провайдеры перевода получают текст без снимков экрана. Для обмена должны работать игра и Studio.
 
-**Локальная память переводов включена по умолчанию.** Studio 0.2.55 с Companion 0.2.45–0.2.47 запоминает подходящие успешные переводы входящих сообщений из общих и групповых чатов, включая гильдию, офицерский чат и сообщества. Сохраняются перевод, исходный язык и хеш полного запроса с языком перевода. Сам перевод может содержать личные данные. Личные сообщения, беседы Battle.net, исходящие черновики, тесты и запросы неизвестного типа не используют эту память. При этом они могут передаваться внешним сервисам для перевода.
+**Локальная память переводов включена по умолчанию.** Studio 0.2.56 с Companion 0.2.45–0.2.48 запоминает подходящие успешные переводы входящих сообщений из общих и групповых чатов, включая гильдию, офицерский чат и сообщества. Сохраняются перевод, исходный язык и хеш полного запроса с языком перевода. Сам перевод может содержать личные данные. Личные сообщения, беседы Battle.net, исходящие черновики, тесты и запросы неизвестного типа не используют эту память. При этом они могут передаваться внешним сервисам для перевода.
 
 Память общая для персонажей одного профиля Studio. Windows шифрует файл для текущего пользователя. Если шифрование недоступно, новые записи остаются только в оперативной памяти. При достижении 20 000 записей или 20 МБ удаляются те, которыми дольше всего не пользовались. Фиксированного срока хранения нет. Очистить память или отключить её с удалением записей можно в настройках Studio. В аддоне «Переводчик → Каналы чата» можно отключить перевод выбранных каналов. Это не удаляет ранее сохранённые записи.
 
-Текст может оставаться в памяти, чате, черновиках и временных данных шрифтов. Игра может вести собственные журналы. Studio хранит настройки и до 1 000 строк диагностики. Журнал может содержать пути к папкам, версии, время, языки, размеры сообщений и коды ошибок. Companion сохраняет до 80 записей диагностики в SavedVariables игры и при инициализации отсеивает записи старше семи дней. Автоматической отправки журналов разработчику нет.
+Текст может оставаться в памяти, чате, черновиках и временных данных шрифтов. Игра может вести собственные журналы. Studio хранит настройки и до 1 000 строк диагностики. Журнал может содержать пути к папкам, версии, время, языки, размеры сообщений и коды ошибок. Companion сохраняет до 80 записей диагностики в SavedVariables игры и при инициализации отсеивает записи старше семи дней. Для быстрых ответов действует отдельный локальный журнал до 160 событий и 40 ошибок. Автоматической отправки журналов разработчику нет.
 
 ### Как управлять обработкой
 
