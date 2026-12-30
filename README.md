@@ -12,7 +12,9 @@ Read a party message in your own language, reply in theirs and check what your l
 
 [Studio 0.2.57 for Windows (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Get the add-on on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.57/Wayloom-Studio-0.2.57-Portable.zip) · [Checksums](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
 
-**[New in Studio 0.2.57](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.57)** · Lost chat translation after switching to Windowed (Fullscreen)? Studio now checks how WoW has scaled or shifted the add-on signal and adjusts automatically. Works with Companion 0.2.48.
+**[New in Studio 0.2.57](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.57)** · Lost chat translation after switching to Windowed (Fullscreen)? Studio now checks how WoW has scaled or shifted the add-on signal and adjusts automatically. Works with Companion 0.2.49 and 0.2.48.
+
+**[Companion 0.2.49 on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/10753250)** · Try loot rolls in raids of up to 40 players. Raid rolls are off by default. **Fully restart WoW after updating the add-on** to load the new files. A UI reload alone won’t load them.
 
 > **In party chat**  
 > Mira　¿Necesitas ayuda con esa misión?  
@@ -27,7 +29,7 @@ Press **Shift+Enter** to preview your reply. Press **Enter** when you’re ready
 
 1. **Install Studio** and confirm your WoW Forever folder. Leave Studio running in the Windows tray.
 2. **Install [Wayloom Companion](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all)** separately through CurseForge. For a manual install, extract the `WayloomCompanion` folder into `_forever_\Interface\AddOns`.
-3. **Restart WoW.** Enable **Wayloom Companion** and **Wayloom Runtime** in AddOns. In Companion, review the welcome screen and confirm online translation if you want to use it. Open `/wayloom` to choose your languages.
+3. **Fully restart WoW after installing or updating the add-on.** Enable **Wayloom Companion** and **Wayloom Runtime** in AddOns. In Companion, review the welcome screen and confirm online translation if you want to use it. Open `/wayloom` to choose your languages.
 
 **The first time you run Companion 0.2.48**, the add-on turns on Translator, Game Glossary, Quick Replies, Auction and Loot Rolls, even if you previously disabled them. It also hides the default Blizzard roll windows. Open `/wayloom` to review these settings. The add-on remembers your changes and keeps your previous online translation consent choice.
 
@@ -133,7 +135,9 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 [Установщик Studio 0.2.57 (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Версия без установки (ZIP)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.57/Wayloom-Studio-0.2.57-Portable.zip) · [Контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
 
-**[Новое в Studio 0.2.57](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.57)** · Пропал перевод чата после перехода в режим «Полный экран (оконный)»? Studio теперь сама определяет масштаб и положение сигнала аддона. Работает с Companion 0.2.48.
+**[Новое в Studio 0.2.57](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.57)** · Пропал перевод чата после перехода в режим «Полный экран (оконный)»? Studio теперь сама определяет масштаб и положение сигнала аддона. Работает с Companion 0.2.49 и 0.2.48.
+
+**[Companion 0.2.49 на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/10753250)** · Попробуйте розыгрыши добычи в рейде до 40 игроков. Рейдовый режим по умолчанию выключен. **После обновления аддона полностью перезапустите WoW**, чтобы игра загрузила новые файлы. Одной команды `/reload` недостаточно.
 
 > **В чате группы**  
 > Mira　Need a hand with that quest?  
@@ -148,7 +152,7 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 1. **Установите Studio** и проверьте путь к папке WoW Forever. Оставьте приложение запущенным в трее Windows.
 2. **Установите [аддон Wayloom Companion](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all)** отдельно через CurseForge. При ручной установке распакуйте папку `WayloomCompanion` в `_forever_\Interface\AddOns`.
-3. **Перезапустите WoW.** Включите **Wayloom Companion** и **Wayloom Runtime** в списке аддонов. В аддоне прочитайте приветствие и подтвердите онлайн-перевод, если хотите им пользоваться. Для выбора языков введите `/wayloom`.
+3. **Полностью перезапустите WoW после установки или обновления аддона.** Включите **Wayloom Companion** и **Wayloom Runtime** в списке аддонов. В аддоне прочитайте приветствие и подтвердите онлайн-перевод, если хотите им пользоваться. Для выбора языков введите `/wayloom`.
 
 **При первом запуске Companion 0.2.48** аддон включит переводчик, игровой словарь, быстрые ответы, аукцион и розыгрыш добычи, даже если вы их отключали. Он также скроет стандартное окно розыгрыша Blizzard. Откройте `/wayloom`, чтобы выбрать нужные функции. Аддон запомнит изменения. Ваше решение о согласии на онлайн-перевод сохранится.
 
