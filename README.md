@@ -14,7 +14,7 @@ Read a party message in your own language, reply in theirs and check what your l
 
 **[New in Studio 0.2.58](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.58)** · Spot a mistranslation? Click **[?]** to report it. If the connection drops, Studio retries automatically. With Companion 0.2.50 we can also see how that line was translated. Companion 0.2.49 still works.
 
-**[Companion 0.2.49 on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/10753250)** · Try loot rolls in raids of up to 40 players. Raid rolls are off by default. **Fully restart WoW after updating the add-on** to load the new files. A UI reload alone won’t load them.
+**[Companion 0.2.50 on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/10816839)** · Try loot rolls in raids of up to 40 players. Raid rolls are off by default. **Fully restart WoW after updating the add-on** to load the new files. A UI reload alone won’t load them.
 
 > **In party chat**  
 > Mira　¿Necesitas ayuda con esa misión?  
@@ -137,7 +137,7 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 **[Новое в Studio 0.2.58](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.58)** · Заметили ошибку перевода? Нажмите **[?]** рядом со строкой. При обрыве связи Studio сама повторит отправку обращения. С Companion 0.2.50 мы также увидим, как получен перевод. Совместимость с Companion 0.2.49 сохранена.
 
-**[Companion 0.2.49 на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/10753250)** · Попробуйте розыгрыши добычи в рейде до 40 игроков. Рейдовый режим по умолчанию выключен. **После обновления аддона полностью перезапустите WoW**, чтобы игра загрузила новые файлы. Одной команды `/reload` недостаточно.
+**[Companion 0.2.50 на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/10816839)** · Попробуйте розыгрыши добычи в рейде до 40 игроков. Рейдовый режим по умолчанию выключен. **После обновления аддона полностью перезапустите WoW**, чтобы игра загрузила новые файлы. Одной команды `/reload` недостаточно.
 
 > **В чате группы**  
 > Mira　Need a hand with that quest?  
