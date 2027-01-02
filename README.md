@@ -10,9 +10,9 @@ Read a party message in your own language, reply in theirs and check what your l
 
 [![Download the latest Wayloom Studio for Windows x64](download-en.svg)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe)
 
-[Studio 0.2.57 for Windows (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Get the add-on on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.57/Wayloom-Studio-0.2.57-Portable.zip) · [Checksums](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
+[Studio 0.2.58 for Windows (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Get the add-on on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Portable ZIP](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.58/Wayloom-Studio-0.2.58-Portable.zip) · [Checksums](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
 
-**[New in Studio 0.2.57](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.57)** · Lost chat translation after switching to Windowed (Fullscreen)? Studio now checks how WoW has scaled or shifted the add-on signal and adjusts automatically. Works with Companion 0.2.49 and 0.2.48.
+**[New in Studio 0.2.58](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.58)** · Spot a mistranslation? Click **[?]** to report it. If the connection drops, Studio retries automatically. With Companion 0.2.50 we can also see how that line was translated. Companion 0.2.49 still works.
 
 **[Companion 0.2.49 on CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/10753250)** · Try loot rolls in raids of up to 40 players. Raid rolls are off by default. **Fully restart WoW after updating the add-on** to load the new files. A UI reload alone won’t load them.
 
@@ -86,7 +86,7 @@ Studio verifies price files from GitHub. If GitHub is unavailable, Studio can do
 
 ## Player suggestions
 
-**“Could I search suggestions by title?”** Share ideas like this directly in game. Open `/wayloom` → **Suggestions** in Companion with Studio 0.2.57 running. Browse open ideas, support one you like or see the **Archive**.
+**“Could I search suggestions by title?”** Share ideas like this directly in game. Open `/wayloom` → **Suggestions** in Companion with Studio 0.2.58 running. Browse open ideas, support one you like or see the **Archive**.
 
 | In the pilot | Cost |
 | --- | ---: |
@@ -96,7 +96,7 @@ Studio verifies price files from GitHub. If GitHub is unavailable, Studio can do
 
 Start with 2 points and save up to 5. The board shows when your next point is due. Submitted ideas and votes sync through Studio after logout or `/reload`. Once synced, changes appear at the next login or interface reload. Approved ideas are public. With online translation enabled, Studio can show published titles, descriptions and public developer replies in your add-on language.
 
-The pilot is read-only if several WoW accounts have Companion saves in the same game folder. [Read the release notes](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.57).
+The pilot is read-only if several WoW accounts have Companion saves in the same game folder. [Read the release notes](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.58).
 
 ## Updates
 
@@ -133,9 +133,9 @@ Wayloom reads a visual signal from the foreground game window and uses local fon
 
 [![Скачать последнюю версию Wayloom Studio для Windows x64](download-ru.svg)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe)
 
-[Установщик Studio 0.2.57 (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Версия без установки (ZIP)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.57/Wayloom-Studio-0.2.57-Portable.zip) · [Контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
+[Установщик Studio 0.2.58 (.exe)](https://github.com/RememberingMe/Wayloom/releases/latest/download/Wayloom-Studio-Setup.exe) · [Аддон на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/all) · [Версия без установки (ZIP)](https://github.com/RememberingMe/Wayloom/releases/download/v0.2.58/Wayloom-Studio-0.2.58-Portable.zip) · [Контрольные суммы](https://github.com/RememberingMe/Wayloom/releases/latest/download/SHA256SUMS.txt)
 
-**[Новое в Studio 0.2.57](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.57)** · Пропал перевод чата после перехода в режим «Полный экран (оконный)»? Studio теперь сама определяет масштаб и положение сигнала аддона. Работает с Companion 0.2.49 и 0.2.48.
+**[Новое в Studio 0.2.58](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.58)** · Заметили ошибку перевода? Нажмите **[?]** рядом со строкой. При обрыве связи Studio сама повторит отправку обращения. С Companion 0.2.50 мы также увидим, как получен перевод. Совместимость с Companion 0.2.49 сохранена.
 
 **[Companion 0.2.49 на CurseForge](https://www.curseforge.com/wow/addons/wayloom-companion-chat-translator/files/10753250)** · Попробуйте розыгрыши добычи в рейде до 40 игроков. Рейдовый режим по умолчанию выключен. **После обновления аддона полностью перезапустите WoW**, чтобы игра загрузила новые файлы. Одной команды `/reload` недостаточно.
 
@@ -209,7 +209,7 @@ Studio проверяет подпись базы цен с GitHub. Если Git
 
 ### Предложения игроков
 
-**«Можно добавить поиск по названию предложения?»** Такими идеями теперь можно делиться прямо в игре. Откройте `/wayloom` → **Предложения** в аддоне с запущенной Studio 0.2.57. Посмотрите открытые темы, поддержите идею другого игрока или загляните во вкладку «Архив».
+**«Можно добавить поиск по названию предложения?»** Такими идеями теперь можно делиться прямо в игре. Откройте `/wayloom` → **Предложения** в аддоне с запущенной Studio 0.2.58. Посмотрите открытые темы, поддержите идею другого игрока или загляните во вкладку «Архив».
 
 | Действие в пилоте | Стоимость |
 | --- | ---: |
@@ -219,7 +219,7 @@ Studio проверяет подпись базы цен с GitHub. Если Git
 
 На старте у вас 2 балла, накопить можно до 5. В разделе видно, когда начислят следующий балл. После выхода из игры или `/reload` Studio передаст отправленные предложения и голоса. После обмена изменения появятся при следующем входе или перезагрузке интерфейса. Одобренные идеи видны всем. Если онлайн-перевод включён, Studio может перевести заголовки, описания опубликованных тем и публичные ответы разработчика на язык аддона.
 
-Если в одной папке WoW есть сохранения аддона нескольких аккаунтов, в пилоте можно только читать общую ленту. [Подробнее об обновлении](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.57).
+Если в одной папке WoW есть сохранения аддона нескольких аккаунтов, в пилоте можно только читать общую ленту. [Подробнее об обновлении](https://github.com/RememberingMe/Wayloom/releases/tag/v0.2.58).
 
 ### Обновления
 
